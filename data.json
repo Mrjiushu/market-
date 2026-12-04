@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04 08:20:30",
-  "updated_iso": "2026-12-04T08:20:30+08:00",
+  "updated": "2026-12-04 16:46:54",
+  "updated_iso": "2026-12-04T16:46:54+08:00",
   "timezone": "Asia/Shanghai",
   "markets": [
     {
@@ -99,12 +99,7 @@
           "name": "闪迪",
           "type": "stock",
           "category": "存储",
-          "available": true,
-          "close": 101.12,
-          "change": 11.05,
-          "change_pct": 12.27,
-          "date": "2026-12-03",
-          "source": "yfinance"
+          "available": false
         },
         {
           "symbol": "MSFT",
@@ -172,7 +167,7 @@
       "key": "hk",
       "name": "港股",
       "data_date": "2026-12-04",
-      "expected_date": "2026-12-03",
+      "expected_date": "2026-12-04",
       "stale": false,
       "items": [
         {
@@ -181,11 +176,11 @@
           "type": "index",
           "category": "",
           "available": true,
-          "close": 22536.62,
-          "change": -126.73,
-          "change_pct": -0.56,
+          "close": 22272.52,
+          "change": -264.1,
+          "change_pct": -1.17,
           "date": "2026-12-04",
-          "source": "yfinance"
+          "source": "sina"
         },
         {
           "symbol": "^HSTECH",
@@ -193,10 +188,10 @@
           "type": "index",
           "category": "",
           "available": true,
-          "close": 3517.81,
-          "change": -22.54,
-          "change_pct": -0.64,
-          "date": "2026-12-03",
+          "close": 3469.14,
+          "change": -48.67,
+          "change_pct": -1.38,
+          "date": "2026-12-04",
           "source": "sina"
         },
         {
@@ -205,10 +200,10 @@
           "type": "stock",
           "category": "大模型",
           "available": true,
-          "close": 341.2,
-          "change": -3.8,
-          "change_pct": -1.1,
-          "date": "2026-12-03",
+          "close": 334.6,
+          "change": -7.2,
+          "change_pct": -2.11,
+          "date": "2026-12-04",
           "source": "sina"
         },
         {
@@ -217,10 +212,10 @@
           "type": "stock",
           "category": "大模型",
           "available": true,
-          "close": 86.05,
-          "change": -0.65,
-          "change_pct": -0.75,
-          "date": "2026-12-03",
+          "close": 83.75,
+          "change": -2.45,
+          "change_pct": -2.84,
+          "date": "2026-12-04",
           "source": "sina"
         },
         {
@@ -229,10 +224,10 @@
           "type": "stock",
           "category": "大模型",
           "available": true,
-          "close": 354.4,
-          "change": 11.8,
-          "change_pct": 3.44,
-          "date": "2026-12-03",
+          "close": 357.6,
+          "change": 4.6,
+          "change_pct": 1.3,
+          "date": "2026-12-04",
           "source": "sina"
         },
         {
@@ -241,10 +236,10 @@
           "type": "stock",
           "category": "大模型",
           "available": true,
-          "close": 137.1,
-          "change": 25.8,
-          "change_pct": 23.18,
-          "date": "2026-12-03",
+          "close": 154.0,
+          "change": 21.4,
+          "change_pct": 16.14,
+          "date": "2026-12-04",
           "source": "sina"
         },
         {
@@ -253,10 +248,10 @@
           "type": "stock",
           "category": "AI芯片",
           "available": true,
-          "close": 53.35,
-          "change": -0.75,
-          "change_pct": -1.39,
-          "date": "2026-12-03",
+          "close": 50.15,
+          "change": -3.1,
+          "change_pct": -5.82,
+          "date": "2026-12-04",
           "source": "sina"
         },
         {
@@ -265,10 +260,10 @@
           "type": "stock",
           "category": "大模型",
           "available": true,
-          "close": 24.38,
-          "change": -0.54,
-          "change_pct": -2.17,
-          "date": "2026-12-03",
+          "close": 23.76,
+          "change": -0.68,
+          "change_pct": -2.78,
+          "date": "2026-12-04",
           "source": "sina"
         }
       ]
@@ -277,7 +272,7 @@
       "key": "kr",
       "name": "韩股",
       "data_date": "2026-12-04",
-      "expected_date": "2026-12-03",
+      "expected_date": "2026-12-04",
       "stale": false,
       "items": [
         {
@@ -286,9 +281,9 @@
           "type": "index",
           "category": "",
           "available": true,
-          "close": 5619.51,
-          "change": 270.65,
-          "change_pct": 5.06,
+          "close": 5241.55,
+          "change": -276.72,
+          "change_pct": -5.01,
           "date": "2026-12-04",
           "source": "yfinance"
         },
@@ -298,9 +293,9 @@
           "type": "index",
           "category": "",
           "available": true,
-          "close": 758.77,
-          "change": 26.57,
-          "change_pct": 3.63,
+          "close": 711.39,
+          "change": -44.74,
+          "change_pct": -5.92,
           "date": "2026-12-04",
           "source": "yfinance"
         },
@@ -310,9 +305,9 @@
           "type": "stock",
           "category": "存储",
           "available": true,
-          "close": 206000.0,
-          "change": 5000.0,
-          "change_pct": 2.49,
+          "close": 188800.0,
+          "change": -12200.0,
+          "change_pct": -6.07,
           "date": "2026-12-04",
           "source": "yfinance"
         },
@@ -322,9 +317,9 @@
           "type": "stock",
           "category": "存储",
           "available": true,
-          "close": 1380000.0,
-          "change": 43000.0,
-          "change_pct": 3.22,
+          "close": 1253000.0,
+          "change": -84000.0,
+          "change_pct": -6.28,
           "date": "2026-12-04",
           "source": "yfinance"
         },
@@ -334,9 +329,9 @@
           "type": "stock",
           "category": "AI芯片",
           "available": true,
-          "close": 185200.0,
-          "change": 2000.0,
-          "change_pct": 1.09,
+          "close": 169100.0,
+          "change": -14100.0,
+          "change_pct": -7.7,
           "date": "2026-12-04",
           "source": "yfinance"
         },
@@ -346,9 +341,9 @@
           "type": "stock",
           "category": "大模型",
           "available": true,
-          "close": 171900.0,
-          "change": 2300.0,
-          "change_pct": 1.36,
+          "close": 162200.0,
+          "change": -7400.0,
+          "change_pct": -4.36,
           "date": "2026-12-04",
           "source": "yfinance"
         }
@@ -358,7 +353,7 @@
       "key": "cn",
       "name": "A股",
       "data_date": "2026-12-04",
-      "expected_date": "2026-12-03",
+      "expected_date": "2026-12-04",
       "stale": false,
       "items": [
         {
@@ -367,11 +362,11 @@
           "type": "index",
           "category": "",
           "available": true,
-          "close": 3664.02,
-          "change": -3.73,
-          "change_pct": -0.1,
+          "close": 3618.69,
+          "change": -45.33,
+          "change_pct": -1.24,
           "date": "2026-12-04",
-          "source": "yfinance"
+          "source": "sina"
         },
         {
           "symbol": "000688.SS",
@@ -379,10 +374,10 @@
           "type": "index",
           "category": "",
           "available": true,
-          "close": 1383.2,
-          "change": -14.54,
-          "change_pct": -1.04,
-          "date": "2026-12-03",
+          "close": 1361.08,
+          "change": -22.12,
+          "change_pct": -1.6,
+          "date": "2026-12-04",
           "source": "sina"
         },
         {
@@ -391,10 +386,10 @@
           "type": "index",
           "category": "",
           "available": true,
-          "close": 2464.51,
-          "change": -19.79,
-          "change_pct": -0.8,
-          "date": "2026-12-03",
+          "close": 2354.09,
+          "change": -110.42,
+          "change_pct": -4.48,
+          "date": "2026-12-04",
           "source": "sina"
         },
         {
@@ -403,10 +398,10 @@
           "type": "index",
           "category": "",
           "available": true,
-          "close": 4059.93,
-          "change": -16.16,
-          "change_pct": -0.4,
-          "date": "2026-12-03",
+          "close": 4005.79,
+          "change": -54.14,
+          "change_pct": -1.33,
+          "date": "2026-12-04",
           "source": "sina"
         },
         {
@@ -415,10 +410,10 @@
           "type": "stock",
           "category": "光模块",
           "available": true,
-          "close": 484.13,
-          "change": -10.48,
-          "change_pct": -2.12,
-          "date": "2026-12-03",
+          "close": 440.0,
+          "change": -44.13,
+          "change_pct": -9.12,
+          "date": "2026-12-04",
           "source": "sina"
         },
         {
@@ -427,10 +422,10 @@
           "type": "stock",
           "category": "光模块",
           "available": true,
-          "close": 214.14,
-          "change": -7.84,
-          "change_pct": -3.53,
-          "date": "2026-12-03",
+          "close": 196.5,
+          "change": -17.64,
+          "change_pct": -8.24,
+          "date": "2026-12-04",
           "source": "sina"
         },
         {
@@ -439,10 +434,10 @@
           "type": "stock",
           "category": "光模块",
           "available": true,
-          "close": 158.46,
-          "change": 2.76,
-          "change_pct": 1.77,
-          "date": "2026-12-03",
+          "close": 140.2,
+          "change": -18.26,
+          "change_pct": -11.52,
+          "date": "2026-12-04",
           "source": "sina"
         },
         {
@@ -451,10 +446,10 @@
           "type": "stock",
           "category": "存储",
           "available": true,
-          "close": 240.92,
-          "change": -5.03,
-          "change_pct": -2.05,
-          "date": "2026-12-03",
+          "close": 231.89,
+          "change": -9.03,
+          "change_pct": -3.75,
+          "date": "2026-12-04",
           "source": "sina"
         },
         {
@@ -463,10 +458,10 @@
           "type": "stock",
           "category": "存储",
           "available": true,
-          "close": 218.04,
-          "change": -4.14,
-          "change_pct": -1.86,
-          "date": "2026-12-03",
+          "close": 206.6,
+          "change": -11.44,
+          "change_pct": -5.25,
+          "date": "2026-12-04",
           "source": "sina"
         },
         {
@@ -475,10 +470,10 @@
           "type": "stock",
           "category": "存储",
           "available": true,
-          "close": 39.1,
-          "change": -0.35,
-          "change_pct": -0.89,
-          "date": "2026-12-03",
+          "close": 39.3,
+          "change": 0.2,
+          "change_pct": 0.51,
+          "date": "2026-12-04",
           "source": "sina"
         },
         {
@@ -487,10 +482,10 @@
           "type": "stock",
           "category": "大模型",
           "available": true,
-          "close": 36.8,
-          "change": 0.26,
-          "change_pct": 0.71,
-          "date": "2026-12-03",
+          "close": 36.39,
+          "change": -0.41,
+          "change_pct": -1.11,
+          "date": "2026-12-04",
           "source": "sina"
         },
         {
@@ -499,10 +494,10 @@
           "type": "stock",
           "category": "AI芯片",
           "available": true,
-          "close": 1035.9,
-          "change": -54.1,
-          "change_pct": -4.96,
-          "date": "2026-12-03",
+          "close": 1010.99,
+          "change": -24.91,
+          "change_pct": -2.4,
+          "date": "2026-12-04",
           "source": "sina"
         }
       ]
@@ -513,15 +508,11 @@
       "symbol": "CNY=X",
       "name": "美元/人民币",
       "pair": "USD/CNY",
-      "rate": 6.6606,
-      "change": -0.0027,
-      "change_pct": -0.04,
-      "date": "2026-12-03",
+      "rate": 6.6675,
+      "change": 0.0069,
+      "change_pct": 0.1,
+      "date": "2026-12-04",
       "history": [
-        [
-          "2026-10-22",
-          6.6779
-        ],
         [
           "2026-10-23",
           6.6779
@@ -641,6 +632,10 @@
         [
           "2026-12-03",
           6.6606
+        ],
+        [
+          "2026-12-04",
+          6.6675
         ]
       ]
     },
@@ -648,9 +643,9 @@
       "symbol": "JPY=X",
       "name": "美元/日元",
       "pair": "USD/JPY",
-      "rate": 160.85,
-      "change": 0.273,
-      "change_pct": 0.17,
+      "rate": 161.04,
+      "change": 0.464,
+      "change_pct": 0.29,
       "date": "2026-12-04",
       "history": [
         [
@@ -775,7 +770,7 @@
         ],
         [
           "2026-12-04",
-          160.85
+          161.04
         ]
       ]
     },
@@ -783,9 +778,9 @@
       "symbol": "KRW=X",
       "name": "美元/韩元",
       "pair": "USD/KRW",
-      "rate": 1316.34,
-      "change": -9.24,
-      "change_pct": -0.7,
+      "rate": 1322.42,
+      "change": -3.16,
+      "change_pct": -0.24,
       "date": "2026-12-04",
       "history": [
         [
@@ -910,7 +905,7 @@
         ],
         [
           "2026-12-04",
-          1316.34
+          1322.42
         ]
       ]
     }
@@ -922,22 +917,22 @@
         "name": "英伟达",
         "news": [
           {
-            "title": "央行今日开展8000亿元买断式逆回购操作；潘功胜：进一步完善人工智能企业融资支持体系丨盘前情报",
-            "source": "21世纪经济报道",
-            "time": "2026-12-04 08:17",
-            "link": "https://forex.eastmoney.com/a/202612043947225992.html"
-          },
-          {
-            "title": "马斯克“两大王牌”史诗级合并仍存悬念？特斯拉董事长：无定论，不保证！",
-            "source": "财联社",
-            "time": "2026-12-04 08:15",
-            "link": "https://finance.eastmoney.com/a/202612043947225324.html"
-          },
-          {
-            "title": "能源早报｜金钼股份拟24.3亿元收购金仓矿业35%股权；南网储能约85.59亿元投建贵州水城抽水蓄能电站",
+            "title": "【博时市场点评12月4日】三大指数下跌，通信领跌",
             "source": "界面新闻",
-            "time": "2026-12-04 08:09",
-            "link": "https://finance.eastmoney.com/a/202612043947223634.html"
+            "time": "2026-12-04 16:41",
+            "link": "https://finance.eastmoney.com/a/202612043947708779.html"
+          },
+          {
+            "title": "特斯拉股东会实录：机器人瞄准明年量产 马斯克回应“冯骥之问”",
+            "source": "财联社",
+            "time": "2026-12-04 16:32",
+            "link": "https://finance.eastmoney.com/a/202612043947705227.html"
+          },
+          {
+            "title": "ETF市场日报｜三大指数放量回调，消费主题ETF集体走强，创业板成长与算力方向大幅走弱",
+            "source": "界面新闻",
+            "time": "2026-12-04 16:28",
+            "link": "https://finance.eastmoney.com/a/202612043947703979.html"
           }
         ]
       },
@@ -946,22 +941,22 @@
         "name": "博通",
         "news": [
           {
-            "title": "美股收盘：道指终结七连涨，纳指涨0.34%；存储芯片、半导体大反弹，闪迪涨超12%；量子计算股飙升，Quantum X Labs涨超108%",
-            "source": "经纬科创",
-            "time": "2026-12-04 07:43",
-            "link": "https://finance.eastmoney.com/a/202612043947074411.html"
+            "title": "15家支付机构被暂停新增银行卡收单商户入网",
+            "source": "上海证券报·中国证券网",
+            "time": "2026-12-04 16:21",
+            "link": "https://bank.eastmoney.com/a/202612043947695157.html"
           },
           {
-            "title": "美股半导体、存储股大涨！闪迪涨超12%，AMD涨超7%；Anthropic大涨8%创新高；国际油价大跌，金银上涨",
-            "source": "每日经济新闻",
-            "time": "2026-12-04 07:26",
-            "link": "https://finance.eastmoney.com/a/202612043947073988.html"
+            "title": "木头姐研判AI周期：不会重演互联网泡沫 英伟达GPU份额将跌破50%！",
+            "source": "财联社",
+            "time": "2026-12-04 15:40",
+            "link": "https://finance.eastmoney.com/a/202612043947653778.html"
           },
           {
-            "title": "经纬早班车｜道指终结七连涨；特斯拉和SpaceX计划在圣诞节前宣布合并",
-            "source": "中新经纬",
-            "time": "2026-12-04 07:15",
-            "link": "https://finance.eastmoney.com/a/202612043947056946.html"
+            "title": "大额存单近期密集上新：一度遭集体下架或缩减，10月底六大行全部重启发行；分析称利率上行空间有限，认购新规等明年3月份施行",
+            "source": "界面新闻",
+            "time": "2026-12-04 14:14",
+            "link": "https://finance.eastmoney.com/a/202612043947663151.html"
           }
         ]
       },
@@ -970,22 +965,22 @@
         "name": "美光科技",
         "news": [
           {
-            "title": "全线拉升，存储芯片股、金价大涨",
-            "source": "中国基金报",
-            "time": "2026-12-04 08:10",
-            "link": "https://finance.eastmoney.com/a/202612043947211930.html"
-          },
-          {
-            "title": "昨夜，网安概念、半导体爆发！特朗普：美联储应该降低利率",
+            "title": "688262、002213，炸板！",
             "source": "证券时报",
-            "time": "2026-12-04 08:08",
-            "link": "https://forex.eastmoney.com/a/202612043947201713.html"
+            "time": "2026-12-04 11:23",
+            "link": "https://finance.eastmoney.com/a/202612043947521962.html"
           },
           {
-            "title": "盘前必读丨美股量子计算概念股大涨；剑桥科技拟15.2亿元购买光芯片资产",
-            "source": "第一财经",
-            "time": "2026-12-04 08:06",
-            "link": "https://finance.eastmoney.com/a/202612043947224126.html"
+            "title": "高盛再唱多！存储芯片概念大反弹，成都华微20CM涨停",
+            "source": "21世纪经济报道",
+            "time": "2026-12-04 11:17",
+            "link": "https://finance.eastmoney.com/a/202612043947517687.html"
+          },
+          {
+            "title": "成都华微涨停",
+            "source": "中国证券报·中证金牛座",
+            "time": "2026-12-04 11:05",
+            "link": "https://finance.eastmoney.com/a/202612043947514388.html"
           }
         ]
       },
@@ -994,22 +989,22 @@
         "name": "西部数据",
         "news": [
           {
-            "title": "昨夜今晨重大事件汇总",
-            "source": "第一财经",
-            "time": "2026-12-04 07:36",
-            "link": "https://finance.eastmoney.com/a/202612043947171473.html"
+            "title": "纳指收涨！半导体走强，存储分化，莱迪思半导体涨超18%，闪迪涨超12%",
+            "source": "中国经营报",
+            "time": "2026-12-04 10:33",
+            "link": "https://finance.eastmoney.com/a/202612043947494438.html"
           },
           {
-            "title": "界面早报 | 央行将开展8000亿元买断式逆回购操作；DeepSeek发布AI系统性风险管理政策",
-            "source": "界面新闻",
-            "time": "2026-12-04 07:28",
-            "link": "https://forex.eastmoney.com/a/202612043947055472.html"
+            "title": "两大存储巨头，快速拉升！",
+            "source": "证券时报",
+            "time": "2026-12-04 09:12",
+            "link": "https://finance.eastmoney.com/a/202612043947412227.html"
           },
           {
-            "title": "昨夜今晨 量子计算、网络安全股集体大涨！特朗普：美联储应该降息！“英法领导人密谋延长俄乌冲突”！",
-            "source": "期货日报",
-            "time": "2026-12-04 07:24",
-            "link": "https://finance.eastmoney.com/a/202612043947005719.html"
+            "title": "美股盘后：三大股指期货下跌，科技七巨头走弱；存储芯片股持续上涨，闪迪涨近5%，SK海力士涨近3%，美光科技涨超1%",
+            "source": "经纬科创",
+            "time": "2026-12-04 08:45",
+            "link": "https://finance.eastmoney.com/a/202612043947236072.html"
           }
         ]
       },
@@ -1018,22 +1013,22 @@
         "name": "闪迪",
         "news": [
           {
-            "title": "全线拉升，存储芯片股、金价大涨",
-            "source": "中国基金报",
-            "time": "2026-12-04 08:10",
-            "link": "https://finance.eastmoney.com/a/202612043947211930.html"
+            "title": "同比增长49.8%！长江存储比特出货量增幅领跑全球主要厂商",
+            "source": "深圳商报·读创",
+            "time": "2026-12-04 14:25",
+            "link": "https://finance.eastmoney.com/a/202612043947609050.html"
           },
           {
-            "title": "昨夜，网安概念、半导体爆发！特朗普：美联储应该降低利率",
+            "title": "688262、002213，炸板！",
             "source": "证券时报",
-            "time": "2026-12-04 08:08",
-            "link": "https://forex.eastmoney.com/a/202612043947201713.html"
+            "time": "2026-12-04 11:23",
+            "link": "https://finance.eastmoney.com/a/202612043947521962.html"
           },
           {
-            "title": "12月4日早间新闻精选",
-            "source": "财联社",
-            "time": "2026-12-04 08:00",
-            "link": "https://finance.eastmoney.com/a/202612043947207668.html"
+            "title": "高盛再唱多！存储芯片概念大反弹，成都华微20CM涨停",
+            "source": "21世纪经济报道",
+            "time": "2026-12-04 11:17",
+            "link": "https://finance.eastmoney.com/a/202612043947517687.html"
           }
         ]
       },
@@ -1042,22 +1037,22 @@
         "name": "微软",
         "news": [
           {
-            "title": "马斯克“两大王牌”史诗级合并仍存悬念？特斯拉董事长：无定论，不保证！",
-            "source": "财联社",
-            "time": "2026-12-04 08:15",
-            "link": "https://finance.eastmoney.com/a/202612043947225324.html"
+            "title": "“后量子密码迁移”概念蹿红",
+            "source": "21世纪经济报道",
+            "time": "2026-12-04 16:30",
+            "link": "https://finance.eastmoney.com/a/202612043947704383.html"
           },
           {
-            "title": "全线拉升，存储芯片股、金价大涨",
-            "source": "中国基金报",
-            "time": "2026-12-04 08:10",
-            "link": "https://finance.eastmoney.com/a/202612043947211930.html"
+            "title": "苹果、Anthropic、亚马逊、谷歌等八大科技巨头集体呼吁升级加密，手机支付、转账还安全吗？专家：不用过度恐慌，真正有威胁的不是这些",
+            "source": "中新经纬",
+            "time": "2026-12-04 16:21",
+            "link": "https://finance.eastmoney.com/a/202612043947697613.html"
           },
           {
-            "title": "牛市早报｜港交所就增设早间及晚间交易时段征询意见",
-            "source": "澎湃新闻",
-            "time": "2026-12-04 08:08",
-            "link": "https://forex.eastmoney.com/a/202612043947213184.html"
+            "title": "量子算法能破解密钥？比特币重挫，爆仓人数大增",
+            "source": "深圳商报·读创",
+            "time": "2026-12-04 16:12",
+            "link": "https://finance.eastmoney.com/a/202612043947688264.html"
           }
         ]
       },
@@ -1066,22 +1061,22 @@
         "name": "谷歌",
         "news": [
           {
-            "title": "马斯克“两大王牌”史诗级合并仍存悬念？特斯拉董事长：无定论，不保证！",
-            "source": "财联社",
-            "time": "2026-12-04 08:15",
-            "link": "https://finance.eastmoney.com/a/202612043947225324.html"
+            "title": "“后量子密码迁移”概念蹿红",
+            "source": "21世纪经济报道",
+            "time": "2026-12-04 16:30",
+            "link": "https://finance.eastmoney.com/a/202612043947704383.html"
           },
           {
-            "title": "全线拉升，存储芯片股、金价大涨",
-            "source": "中国基金报",
-            "time": "2026-12-04 08:10",
-            "link": "https://finance.eastmoney.com/a/202612043947211930.html"
+            "title": "苹果、Anthropic、亚马逊、谷歌等八大科技巨头集体呼吁升级加密，手机支付、转账还安全吗？专家：不用过度恐慌，真正有威胁的不是这些",
+            "source": "中新经纬",
+            "time": "2026-12-04 16:21",
+            "link": "https://finance.eastmoney.com/a/202612043947697613.html"
           },
           {
-            "title": "牛市早报｜港交所就增设早间及晚间交易时段征询意见",
-            "source": "澎湃新闻",
-            "time": "2026-12-04 08:08",
-            "link": "https://forex.eastmoney.com/a/202612043947213184.html"
+            "title": "量子算法能破解密钥？比特币重挫，爆仓人数大增",
+            "source": "深圳商报·读创",
+            "time": "2026-12-04 16:12",
+            "link": "https://finance.eastmoney.com/a/202612043947688264.html"
           }
         ]
       },
@@ -1090,22 +1085,22 @@
         "name": "Meta",
         "news": [
           {
-            "title": "全线拉升，存储芯片股、金价大涨",
-            "source": "中国基金报",
-            "time": "2026-12-04 08:10",
-            "link": "https://finance.eastmoney.com/a/202612043947211930.html"
+            "title": "AI吓跌了比特币，却让量子概念股先涨了一轮",
+            "source": "界面新闻",
+            "time": "2026-12-04 16:06",
+            "link": "https://finance.eastmoney.com/a/202612043947683943.html"
           },
           {
-            "title": "盘前必读丨美股量子计算概念股大涨；剑桥科技拟15.2亿元购买光芯片资产",
-            "source": "第一财经",
-            "time": "2026-12-04 08:06",
-            "link": "https://finance.eastmoney.com/a/202612043947224126.html"
+            "title": "英伟达被勒索组织“盯上”！Inc声称窃取约650GB内部数据，威胁20天内泄露",
+            "source": "财闻",
+            "time": "2026-12-04 15:52",
+            "link": "https://finance.eastmoney.com/a/202612043947662373.html"
           },
           {
-            "title": "12月4日早间新闻精选",
-            "source": "财联社",
-            "time": "2026-12-04 08:00",
-            "link": "https://finance.eastmoney.com/a/202612043947207668.html"
+            "title": "量子密码恐慌传导之际，白宫限期AI巨头落实模型安全监督机制",
+            "source": "界面新闻",
+            "time": "2026-12-04 14:41",
+            "link": "https://finance.eastmoney.com/a/202612043947614828.html"
           }
         ]
       },
@@ -1138,22 +1133,22 @@
         "name": "Lumentum",
         "news": [
           {
-            "title": "昨夜，网安概念、半导体爆发！特朗普：美联储应该降低利率",
+            "title": "溢价1052%！剑桥科技拟花15.2亿元收购苏州鼎芯20%股权，监管火速发函",
+            "source": "时代财经",
+            "time": "2026-12-04 15:50",
+            "link": "https://finance.eastmoney.com/a/202612043947669228.html"
+          },
+          {
+            "title": "英伟达推进5000亿美元算力基建计划，光通信环节扩产明确，5GETF博时(159811)跟踪指数早盘涨超2%",
+            "source": "界面新闻",
+            "time": "2026-12-04 10:33",
+            "link": "https://stock.eastmoney.com/a/202612043947505259.html"
+          },
+          {
+            "title": "两大存储巨头，快速拉升！",
             "source": "证券时报",
-            "time": "2026-12-04 08:08",
-            "link": "https://forex.eastmoney.com/a/202612043947201713.html"
-          },
-          {
-            "title": "清晨集体拉升！AI交易全面回暖！黄仁勋最新发声",
-            "source": "券商中国",
-            "time": "2026-12-04 07:39",
-            "link": "https://finance.eastmoney.com/a/202612043947049068.html"
-          },
-          {
-            "title": "昨夜今晨重大事件汇总",
-            "source": "第一财经",
-            "time": "2026-12-04 07:36",
-            "link": "https://finance.eastmoney.com/a/202612043947171473.html"
+            "time": "2026-12-04 09:12",
+            "link": "https://finance.eastmoney.com/a/202612043947412227.html"
           }
         ]
       }
@@ -1164,22 +1159,22 @@
         "name": "腾讯控股",
         "news": [
           {
-            "title": "南向资金今日净买入12.12亿港元，小米集团-W净买入4.23亿港元",
-            "source": "证券时报网",
-            "time": "2026-12-03 21:03",
-            "link": "https://finance.eastmoney.com/a/202612033946787529.html"
-          },
-          {
-            "title": "12月3日港股通净买入12.12亿港元",
-            "source": "证券时报网",
-            "time": "2026-12-03 21:03",
-            "link": "https://finance.eastmoney.com/a/202612033946788817.html"
-          },
-          {
-            "title": "港股缩量回调恒指跌0.56% 医药黄金成避风港 AI概念股MiniMax大涨19%引资金追捧",
+            "title": "港股光通信、光模块、PCB走弱，科网股普跌；大模型“双雄”齐涨，MiniMax涨超17%，智谱涨超2%｜港股收盘",
             "source": "每日经济新闻",
-            "time": "2026-12-03 18:25",
-            "link": "https://finance.eastmoney.com/a/202612033946649994.html"
+            "time": "2026-12-04 16:35",
+            "link": "https://finance.eastmoney.com/a/202612043947705888.html"
+          },
+          {
+            "title": "九阳股份：不存在所述的相关收购事项",
+            "source": "财联社",
+            "time": "2026-12-04 16:16",
+            "link": "https://finance.eastmoney.com/a/202612043947687211.html"
+          },
+          {
+            "title": "农银国际2027年港股策略：恒指目标25500点 关注三条增配线",
+            "source": "财联社",
+            "time": "2026-12-04 15:42",
+            "link": "https://finance.eastmoney.com/a/202612043947662193.html"
           }
         ]
       },
@@ -1188,22 +1183,22 @@
         "name": "阿里巴巴",
         "news": [
           {
-            "title": "中概股多数收跌，纳斯达克中国金龙指数跌1.20%",
-            "source": "财闻",
-            "time": "2026-12-04 08:08",
-            "link": "https://finance.eastmoney.com/a/202612043947201475.html"
+            "title": "港股光通信、光模块、PCB走弱，科网股普跌；大模型“双雄”齐涨，MiniMax涨超17%，智谱涨超2%｜港股收盘",
+            "source": "每日经济新闻",
+            "time": "2026-12-04 16:35",
+            "link": "https://finance.eastmoney.com/a/202612043947705888.html"
           },
           {
-            "title": "昨夜，网安概念、半导体爆发！特朗普：美联储应该降低利率",
-            "source": "证券时报",
-            "time": "2026-12-04 08:08",
-            "link": "https://forex.eastmoney.com/a/202612043947201713.html"
+            "title": "九阳股份：不存在所述的相关收购事项",
+            "source": "财联社",
+            "time": "2026-12-04 16:16",
+            "link": "https://finance.eastmoney.com/a/202612043947687211.html"
           },
           {
-            "title": "盘前必读丨美股量子计算概念股大涨；剑桥科技拟15.2亿元购买光芯片资产",
-            "source": "第一财经",
-            "time": "2026-12-04 08:06",
-            "link": "https://finance.eastmoney.com/a/202612043947224126.html"
+            "title": "AI跨过山海关：上海“老牌电商”闯进东北小厂做小包装生意，把3块钱敦化大米卖出翻倍价",
+            "source": "时代周报",
+            "time": "2026-12-04 15:54",
+            "link": "https://finance.eastmoney.com/a/202612043947675156.html"
           }
         ]
       },
@@ -1212,22 +1207,22 @@
         "name": "智谱",
         "news": [
           {
-            "title": "国产大模型出海：流量已经到手，钱呢？",
-            "source": "凤凰网财经",
-            "time": "2026-12-03 23:02",
-            "link": "https://finance.eastmoney.com/a/202612033946914654.html"
+            "title": "港股光通信、光模块、PCB走弱，科网股普跌；大模型“双雄”齐涨，MiniMax涨超17%，智谱涨超2%｜港股收盘",
+            "source": "每日经济新闻",
+            "time": "2026-12-04 16:35",
+            "link": "https://finance.eastmoney.com/a/202612043947705888.html"
           },
           {
-            "title": "400家具身智能公司，集体进入“过日子”时代",
-            "source": "凤凰网财经",
-            "time": "2026-12-03 22:59",
-            "link": "https://finance.eastmoney.com/a/202612033946915011.html"
+            "title": "港股收评：恒指、恒科齐跌；PCB、CPO概念股大跌，半导体、有色金属重挫；MINIMAX大涨超17%，阿里、百度、腾讯、小米集体飘绿",
+            "source": "中新经纬",
+            "time": "2026-12-04 16:25",
+            "link": "https://finance.eastmoney.com/a/202612043947705765.html"
           },
           {
-            "title": "2家公司 终止筹划重大资产重组",
-            "source": "中国证券报",
-            "time": "2026-12-03 21:51",
-            "link": "https://finance.eastmoney.com/a/202612033946892527.html"
+            "title": "港股午盘｜恒指跌0.61% MINIMAX-W涨超27%",
+            "source": "第一财经",
+            "time": "2026-12-04 12:05",
+            "link": "https://finance.eastmoney.com/a/202612043947535813.html"
           }
         ]
       },
@@ -1236,22 +1231,22 @@
         "name": "MiniMax",
         "news": [
           {
-            "title": "央行今日开展8000亿元买断式逆回购操作；潘功胜：进一步完善人工智能企业融资支持体系丨盘前情报",
-            "source": "21世纪经济报道",
-            "time": "2026-12-04 08:17",
-            "link": "https://forex.eastmoney.com/a/202612043947225992.html"
+            "title": "港股光通信、光模块、PCB走弱，科网股普跌；大模型“双雄”齐涨，MiniMax涨超17%，智谱涨超2%｜港股收盘",
+            "source": "每日经济新闻",
+            "time": "2026-12-04 16:35",
+            "link": "https://finance.eastmoney.com/a/202612043947705888.html"
           },
           {
-            "title": "MiniMax发布原生多模态模型M4",
-            "source": "界面新闻",
-            "time": "2026-12-04 07:56",
-            "link": "https://finance.eastmoney.com/a/202612043947185292.html"
+            "title": "阿里开源 Qwen4-35B-A3B 平头哥真武芯片提供大规模推理服务",
+            "source": "财闻",
+            "time": "2026-12-04 16:35",
+            "link": "https://finance.eastmoney.com/a/202612043947704847.html"
           },
           {
-            "title": "MiniMax发布旗舰模型M4：对标顶尖模型 总参数2.74万亿",
-            "source": "第一财经",
-            "time": "2026-12-04 07:46",
-            "link": "https://finance.eastmoney.com/a/202612043947093163.html"
+            "title": "港股收评：恒指、恒科齐跌；PCB、CPO概念股大跌，半导体、有色金属重挫；MINIMAX大涨超17%，阿里、百度、腾讯、小米集体飘绿",
+            "source": "中新经纬",
+            "time": "2026-12-04 16:25",
+            "link": "https://finance.eastmoney.com/a/202612043947705765.html"
           }
         ]
       },
@@ -1260,22 +1255,22 @@
         "name": "中芯国际",
         "news": [
           {
-            "title": "12月3日港股通净买入12.12亿港元",
-            "source": "证券时报网",
-            "time": "2026-12-03 21:03",
-            "link": "https://finance.eastmoney.com/a/202612033946788817.html"
+            "title": "港股收评：恒指、恒科齐跌；PCB、CPO概念股大跌，半导体、有色金属重挫；MINIMAX大涨超17%，阿里、百度、腾讯、小米集体飘绿",
+            "source": "中新经纬",
+            "time": "2026-12-04 16:25",
+            "link": "https://finance.eastmoney.com/a/202612043947705765.html"
           },
           {
-            "title": "南向资金今日净买入12.12亿港元，小米集团-W净买入4.23亿港元",
-            "source": "证券时报网",
-            "time": "2026-12-03 21:03",
-            "link": "https://finance.eastmoney.com/a/202612033946787529.html"
+            "title": "中芯国际H股跌幅扩大至6%",
+            "source": "东方财富Choice数据",
+            "time": "2026-12-04 15:02",
+            "link": "https://finance.eastmoney.com/a/202612043947626416.html"
           },
           {
-            "title": "南向资金追踪｜净买入超12亿港元 加仓小米及智谱流出建设银行",
-            "source": "财联社",
-            "time": "2026-12-03 20:12",
-            "link": "https://finance.eastmoney.com/a/202612033946726915.html"
+            "title": "营收增长失速，Open AI营收低于目标近20%，拖累全球科技股！亚太科技股高开低走，科创100ETF汇添富(589980)指数跌近3%！",
+            "source": "界面新闻",
+            "time": "2026-12-04 14:15",
+            "link": "https://stock.eastmoney.com/a/202612043947602371.html"
           }
         ]
       },
@@ -1284,22 +1279,22 @@
         "name": "小米集团",
         "news": [
           {
-            "title": "雪榕生物拟4500万元增资实控人名下半导体项目 标的成立刚“满月”两董事投票反对",
-            "source": "财联社",
-            "time": "2026-12-04 08:16",
-            "link": "https://finance.eastmoney.com/a/202612043947225798.html"
+            "title": "港股光通信、光模块、PCB走弱，科网股普跌；大模型“双雄”齐涨，MiniMax涨超17%，智谱涨超2%｜港股收盘",
+            "source": "每日经济新闻",
+            "time": "2026-12-04 16:35",
+            "link": "https://finance.eastmoney.com/a/202612043947705888.html"
           },
           {
-            "title": "能源早报｜金钼股份拟24.3亿元收购金仓矿业35%股权；南网储能约85.59亿元投建贵州水城抽水蓄能电站",
-            "source": "界面新闻",
-            "time": "2026-12-04 08:09",
-            "link": "https://finance.eastmoney.com/a/202612043947223634.html"
+            "title": "【调研快报】沃顿科技接待荷宝投资管理集团调研",
+            "source": "东方财富Choice数据",
+            "time": "2026-12-04 16:34",
+            "link": "https://stock.eastmoney.com/a/202612043947700943.html"
           },
           {
-            "title": "Waymo洽谈员工股份出售计划 交易估值或达1400亿美元",
-            "source": "界面新闻",
-            "time": "2026-12-04 08:08",
-            "link": "https://finance.eastmoney.com/a/202612043947199240.html"
+            "title": "千亿房企仅剩7家！房地产市场，新变化",
+            "source": "中国商报",
+            "time": "2026-12-04 16:33",
+            "link": "https://finance.eastmoney.com/a/202612043947704068.html"
           }
         ]
       }
@@ -1310,22 +1305,22 @@
         "name": "三星电子",
         "news": [
           {
-            "title": "盘前必读丨美股量子计算概念股大涨；剑桥科技拟15.2亿元购买光芯片资产",
-            "source": "第一财经",
-            "time": "2026-12-04 08:06",
-            "link": "https://finance.eastmoney.com/a/202612043947224126.html"
+            "title": "亚马逊正与三星电子、SK海力士洽谈 采购先进存储组件",
+            "source": "财联社",
+            "time": "2026-12-04 16:07",
+            "link": "https://finance.eastmoney.com/a/202612043947682418.html"
           },
           {
-            "title": "韩国KOSPI指数开盘涨1.83%",
-            "source": "南方财经网",
-            "time": "2026-12-04 08:02",
-            "link": "https://finance.eastmoney.com/a/202612043947223534.html"
+            "title": "重磅！台积电1.4nm核心技术即将首公开 SRAM尺寸刷新纪录",
+            "source": "财闻",
+            "time": "2026-12-04 15:52",
+            "link": "https://finance.eastmoney.com/a/202612043947662797.html"
           },
           {
-            "title": "韩国KOSPI指数开盘涨1.83%，日经225指数涨0.09%",
-            "source": "每日经济新闻",
-            "time": "2026-12-04 08:01",
-            "link": "https://stock.eastmoney.com/a/202612043947216841.html"
+            "title": "技术性牛市“昙花一现” 韩国股市盘中掉头大跌收低5%",
+            "source": "财联社",
+            "time": "2026-12-04 15:41",
+            "link": "https://finance.eastmoney.com/a/202612043947659159.html"
           }
         ]
       },
@@ -1334,22 +1329,22 @@
         "name": "SK海力士",
         "news": [
           {
-            "title": "昨夜，网安概念、半导体爆发！特朗普：美联储应该降低利率",
-            "source": "证券时报",
-            "time": "2026-12-04 08:08",
-            "link": "https://forex.eastmoney.com/a/202612043947201713.html"
+            "title": "亚马逊正与三星电子、SK海力士洽谈 采购先进存储组件",
+            "source": "财联社",
+            "time": "2026-12-04 16:07",
+            "link": "https://finance.eastmoney.com/a/202612043947682418.html"
           },
           {
-            "title": "盘前必读丨美股量子计算概念股大涨；剑桥科技拟15.2亿元购买光芯片资产",
-            "source": "第一财经",
-            "time": "2026-12-04 08:06",
-            "link": "https://finance.eastmoney.com/a/202612043947224126.html"
+            "title": "技术性牛市“昙花一现” 韩国股市盘中掉头大跌收低5%",
+            "source": "财联社",
+            "time": "2026-12-04 15:41",
+            "link": "https://finance.eastmoney.com/a/202612043947659159.html"
           },
           {
-            "title": "韩国KOSPI指数开盘涨1.83%",
-            "source": "南方财经网",
-            "time": "2026-12-04 08:02",
-            "link": "https://finance.eastmoney.com/a/202612043947223534.html"
+            "title": "长江存储居全球NAND出货量前三，国产替代或迎产业新拐点",
+            "source": "每日经济新闻",
+            "time": "2026-12-04 14:52",
+            "link": "https://stock.eastmoney.com/a/202612043947622746.html"
           }
         ]
       },
@@ -1358,22 +1353,22 @@
         "name": "韩美半导体",
         "news": [
           {
-            "title": "央行今日开展8000亿元买断式逆回购操作；潘功胜：进一步完善人工智能企业融资支持体系丨盘前情报",
-            "source": "21世纪经济报道",
-            "time": "2026-12-04 08:17",
-            "link": "https://forex.eastmoney.com/a/202612043947225992.html"
+            "title": "【调研快报】昌红科技接待光大保德信等6家机构调研",
+            "source": "东方财富Choice数据",
+            "time": "2026-12-04 16:35",
+            "link": "https://stock.eastmoney.com/a/202612043947702259.html"
           },
           {
-            "title": "雪榕生物拟4500万元增资实控人名下半导体项目 标的成立刚“满月”两董事投票反对",
-            "source": "财联社",
-            "time": "2026-12-04 08:16",
-            "link": "https://finance.eastmoney.com/a/202612043947225798.html"
+            "title": "港股光通信、光模块、PCB走弱，科网股普跌；大模型“双雄”齐涨，MiniMax涨超17%，智谱涨超2%｜港股收盘",
+            "source": "每日经济新闻",
+            "time": "2026-12-04 16:35",
+            "link": "https://finance.eastmoney.com/a/202612043947705888.html"
           },
           {
-            "title": "马斯克“两大王牌”史诗级合并仍存悬念？特斯拉董事长：无定论，不保证！",
+            "title": "特斯拉股东会实录：机器人瞄准明年量产 马斯克回应“冯骥之问”",
             "source": "财联社",
-            "time": "2026-12-04 08:15",
-            "link": "https://finance.eastmoney.com/a/202612043947225324.html"
+            "time": "2026-12-04 16:32",
+            "link": "https://finance.eastmoney.com/a/202612043947705227.html"
           }
         ]
       },
@@ -1408,22 +1403,22 @@
         "name": "中际旭创",
         "news": [
           {
-            "title": "恒生科技指数成份股扩容下周一生效 向“互联网科技+硬科技”并行格局切换",
-            "source": "证券时报",
-            "time": "2026-12-04 01:59",
-            "link": "https://finance.eastmoney.com/a/202612043946961558.html"
+            "title": "港股光通信、光模块、PCB走弱，科网股普跌；大模型“双雄”齐涨，MiniMax涨超17%，智谱涨超2%｜港股收盘",
+            "source": "每日经济新闻",
+            "time": "2026-12-04 16:35",
+            "link": "https://finance.eastmoney.com/a/202612043947705888.html"
           },
           {
-            "title": "18股特大单净流入超2亿元",
+            "title": "大宗交易：中际旭创成交3300.00万元（12-4）",
+            "source": "东方财富Choice数据",
+            "time": "2026-12-04 16:32",
+            "link": "https://stock.eastmoney.com/a/202612043947699344.html"
+          },
+          {
+            "title": "港股收盘丨恒指跌1.17% MINIMAX-W收涨超17%",
             "source": "第一财经",
-            "time": "2026-12-03 22:31",
-            "link": "https://finance.eastmoney.com/a/202612033946894621.html"
-          },
-          {
-            "title": "2家公司 终止筹划重大资产重组",
-            "source": "中国证券报",
-            "time": "2026-12-03 21:51",
-            "link": "https://finance.eastmoney.com/a/202612033946892527.html"
+            "time": "2026-12-04 16:12",
+            "link": "https://finance.eastmoney.com/a/202612043947688053.html"
           }
         ]
       },
@@ -1432,22 +1427,22 @@
         "name": "新易盛",
         "news": [
           {
-            "title": "18股特大单净流入超2亿元",
-            "source": "第一财经",
-            "time": "2026-12-03 22:31",
-            "link": "https://finance.eastmoney.com/a/202612033946894621.html"
+            "title": "宽基ETF尾盘再爆量 放量大跌后A股怎么走？",
+            "source": "东方财富研究中心",
+            "time": "2026-12-04 16:10",
+            "link": "https://stock.eastmoney.com/a/202612043947685547.html"
           },
           {
-            "title": "三个市场现象需要引起重视——道达投资手记",
-            "source": "每日经济新闻",
-            "time": "2026-12-03 18:22",
-            "link": "https://finance.eastmoney.com/a/202612033946647973.html"
+            "title": "今日主力复盘，31.15亿元抢筹华胜天成",
+            "source": "21世纪经济报道",
+            "time": "2026-12-04 15:27",
+            "link": "https://finance.eastmoney.com/a/202612043947650923.html"
           },
           {
-            "title": "主力资金｜7股尾盘遭主力大幅出逃",
-            "source": "数据宝",
-            "time": "2026-12-03 18:02",
-            "link": "https://finance.eastmoney.com/a/202612033946635580.html"
+            "title": "A股收评：上证指数下跌1.24%，白酒板块涨幅居前，39股涨停",
+            "source": "21世纪经济报道",
+            "time": "2026-12-04 15:17",
+            "link": "https://finance.eastmoney.com/a/202612043947636757.html"
           }
         ]
       },
@@ -1456,22 +1451,22 @@
         "name": "天孚通信",
         "news": [
           {
-            "title": "风口与准备最久的人相遇了",
-            "source": "证券时报",
-            "time": "2026-12-04 01:59",
-            "link": "https://finance.eastmoney.com/a/202612043946960646.html"
+            "title": "宽基ETF尾盘再爆量 放量大跌后A股怎么走？",
+            "source": "东方财富研究中心",
+            "time": "2026-12-04 16:10",
+            "link": "https://stock.eastmoney.com/a/202612043947685547.html"
           },
           {
-            "title": "天孚通信董事长邹支农：以前所未有的速度扩产才能跟上客户需求",
-            "source": "证券时报",
-            "time": "2026-12-04 01:59",
-            "link": "https://finance.eastmoney.com/a/202612043946960915.html"
+            "title": "A股市场冲高回落 白酒股表现活跃",
+            "source": "上海证券报·中国证券网",
+            "time": "2026-12-04 16:09",
+            "link": "https://finance.eastmoney.com/a/202612043947687563.html"
           },
           {
-            "title": "天孚通信：关于董事会完成换届选举及聘任高级管理人员、证券事务代表的公告",
-            "source": "证券日报",
-            "time": "2026-12-03 21:22",
-            "link": "https://finance.eastmoney.com/a/202612033946835379.html"
+            "title": "A股收评：创业板指冲高回落跌超4% 全市场下跌个股近5100只",
+            "source": "南方财经网",
+            "time": "2026-12-04 15:03",
+            "link": "https://finance.eastmoney.com/a/202612043947633786.html"
           }
         ]
       },
@@ -1480,22 +1475,22 @@
         "name": "兆易创新",
         "news": [
           {
-            "title": "沪市主板利好公告持续披露",
-            "source": "经济参考网",
-            "time": "2026-12-03 19:57",
-            "link": "https://finance.eastmoney.com/a/202612033946700846.html"
+            "title": "A股收评：上证指数下跌1.24%，白酒板块涨幅居前，39股涨停",
+            "source": "21世纪经济报道",
+            "time": "2026-12-04 15:17",
+            "link": "https://finance.eastmoney.com/a/202612043947636757.html"
           },
           {
-            "title": "主力动向：12月3日特大单净流出82.06亿元",
-            "source": "证券时报网",
-            "time": "2026-12-03 16:55",
-            "link": "https://finance.eastmoney.com/a/202612033946583580.html"
+            "title": "沪深两市今日成交额合计2.02万亿元，中际旭创成交额居首",
+            "source": "界面新闻",
+            "time": "2026-12-04 15:04",
+            "link": "https://finance.eastmoney.com/a/202612043947632044.html"
           },
           {
-            "title": "电子行业资金流出榜：寒武纪等46股净流出资金超亿元",
-            "source": "证券时报网",
-            "time": "2026-12-03 16:51",
-            "link": "https://finance.eastmoney.com/a/202612033946575826.html"
+            "title": "新易盛、长鑫科技、中际旭创、华胜天成、兆易创新，成交额均超百亿元！",
+            "source": "上海证券报",
+            "time": "2026-12-04 12:39",
+            "link": "https://finance.eastmoney.com/a/202612043947548413.html"
           }
         ]
       },
@@ -1504,22 +1499,22 @@
         "name": "江波龙",
         "news": [
           {
-            "title": "深沪北百元股数量达163只，科创板股票占50.31%",
-            "source": "证券时报网",
-            "time": "2026-12-03 16:50",
-            "link": "https://finance.eastmoney.com/a/202612033946581960.html"
+            "title": "20cm速递 | 标的指数强势上涨2.22%，创业板人工智能ETF国泰（159388）盘中走高",
+            "source": "每日经济新闻",
+            "time": "2026-12-04 10:57",
+            "link": "https://stock.eastmoney.com/a/202612043947623550.html"
           },
           {
-            "title": "Meta接近达成两笔数百亿美元算力大单，创业板算力指数开盘走高",
+            "title": "Meta据称接近达成数百亿美元算力租赁大单，机构：外部不确定性加速国产创新，关注自主可控主线",
             "source": "21世纪经济报道",
-            "time": "2026-12-03 10:05",
-            "link": "https://stock.eastmoney.com/a/202612033946344451.html"
+            "time": "2026-12-04 10:25",
+            "link": "https://stock.eastmoney.com/a/202612043947487678.html"
           },
           {
-            "title": "年内定增募资排行榜：7家公司募资超百亿元",
-            "source": "证券时报网",
-            "time": "2026-12-03 09:54",
-            "link": "https://finance.eastmoney.com/a/202612033946337141.html"
+            "title": "科创创业50ETF鹏华(159012)标的指数涨超1.8%，海外产业利好催化，CPO、存储芯片早盘走强",
+            "source": "界面新闻",
+            "time": "2026-12-04 10:13",
+            "link": "https://stock.eastmoney.com/a/202612043947484266.html"
           }
         ]
       },
@@ -1528,22 +1523,22 @@
         "name": "长鑫科技",
         "news": [
           {
-            "title": "莫把“甜点”当“主菜” 理财产品打新收益待观察",
-            "source": "中国证券报",
-            "time": "2026-12-04 06:07",
-            "link": "https://bank.eastmoney.com/a/202612043946986923.html"
+            "title": "宁波银行连续18年获评深交所信披最高等级A级",
+            "source": "中国新闻网",
+            "time": "2026-12-04 16:23",
+            "link": "https://bank.eastmoney.com/a/202612043947692356.html"
           },
           {
-            "title": "全力冲刺全年盈利目标！李斌：蔚来要做换电界的“苹果”，出海调整为以乐道品牌为主",
-            "source": "每日经济新闻",
-            "time": "2026-12-03 21:36",
-            "link": "https://finance.eastmoney.com/a/202612033946826014.html"
+            "title": "资金风向标 | 华胜天成获资金净流入超30亿元",
+            "source": "上海证券报·中国证券网",
+            "time": "2026-12-04 16:07",
+            "link": "https://finance.eastmoney.com/a/202612043947684177.html"
           },
           {
-            "title": "民生银行上调6只代销基金风险等级，债券型也升至R4，年内银行已多次上调热门基金风评",
+            "title": "A股投行格局改写 谁固若金汤 谁后起之秀 谁明显滑坡？",
             "source": "财联社",
-            "time": "2026-12-03 18:17",
-            "link": "https://fund.eastmoney.com/a/202612033946850256.html"
+            "time": "2026-12-04 16:07",
+            "link": "https://finance.eastmoney.com/a/202612043947684281.html"
           }
         ]
       },
@@ -1552,22 +1547,22 @@
         "name": "科大讯飞",
         "news": [
           {
-            "title": "后量子密码迁移提速！量子安全赛道迎催化 多股获资金加仓(名单)",
-            "source": "东方财富研究中心",
-            "time": "2026-12-04 06:25",
-            "link": "https://finance.eastmoney.com/a/202612043946991179.html"
+            "title": "物理AI产业空间广阔，机器人ETF嘉实(159526)聚焦机器人全产业链",
+            "source": "界面新闻",
+            "time": "2026-12-04 13:58",
+            "link": "https://stock.eastmoney.com/a/202612043947619025.html"
           },
           {
-            "title": "国模+国芯再突破：DeepSeek昇腾推理开源 国产算力生态进展几何？",
-            "source": "财联社",
-            "time": "2026-12-03 19:01",
-            "link": "https://finance.eastmoney.com/a/202612033946665145.html"
+            "title": "机器人ETF鹏华(159278)交投活跃，特斯拉人形机器人已在弗里蒙特工厂投产",
+            "source": "界面新闻",
+            "time": "2026-12-04 11:06",
+            "link": "https://stock.eastmoney.com/a/202612043947588165.html"
           },
           {
-            "title": "云智软通完成数亿元A+及A++轮融资 创始人曾任职华为",
-            "source": "科创板日报",
-            "time": "2026-12-03 18:10",
-            "link": "https://finance.eastmoney.com/a/202612033946852681.html"
+            "title": "MiniMax发布新一代旗舰模型M4，AI人工智能ETF平安(512930)标的指数涨超1.5%",
+            "source": "界面新闻",
+            "time": "2026-12-04 10:38",
+            "link": "https://stock.eastmoney.com/a/202612043947500852.html"
           }
         ]
       },
@@ -1576,22 +1571,22 @@
         "name": "寒武纪",
         "news": [
           {
-            "title": "18股特大单净流入超2亿元",
-            "source": "第一财经",
-            "time": "2026-12-03 22:31",
-            "link": "https://finance.eastmoney.com/a/202612033946894621.html"
+            "title": "营收增长失速，Open AI营收低于目标近20%，拖累全球科技股！亚太科技股高开低走，科创100ETF汇添富(589980)指数跌近3%！",
+            "source": "界面新闻",
+            "time": "2026-12-04 14:15",
+            "link": "https://stock.eastmoney.com/a/202612043947602371.html"
           },
           {
-            "title": "【财闻联播】涉及量子计算，国盾量子最新公告！回应“资不抵税”传闻，奈雪的茶创始人夫妇已申报缴纳个税",
-            "source": "券商中国",
-            "time": "2026-12-03 20:54",
-            "link": "https://forex.eastmoney.com/a/202612033946903584.html"
+            "title": "八巨头联合声明加速后量子密码迁移！创业板ETF汇添富(159247)指数回调超2%，科创50ETF汇添富(588870)昨日吸金超3800万元",
+            "source": "界面新闻",
+            "time": "2026-12-04 11:53",
+            "link": "https://stock.eastmoney.com/a/202612043947576073.html"
           },
           {
-            "title": "海光信息迎双芯兑现期：利润质量待验，估值锚定2027年",
-            "source": "时代周报",
-            "time": "2026-12-03 20:10",
-            "link": "https://finance.eastmoney.com/a/202612033946726291.html"
+            "title": "20cm速递 | 科创板人工智能指数上涨1.70%，板块估值处近一年低位",
+            "source": "每日经济新闻",
+            "time": "2026-12-04 11:11",
+            "link": "https://stock.eastmoney.com/a/202612043947519263.html"
           }
         ]
       }
