@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-19 01:58:29",
-  "updated_iso": "2026-12-19T01:58:29+08:00",
+  "updated": "2026-12-19 05:46:48",
+  "updated_iso": "2026-12-19T05:46:48+08:00",
   "timezone": "Asia/Shanghai",
   "markets": [
     {
       "key": "us",
       "name": "美股",
       "data_date": "2026-12-18",
-      "expected_date": "2026-12-17",
+      "expected_date": "2026-12-18",
       "stale": false,
       "items": [
         {
@@ -16,9 +16,9 @@
           "type": "index",
           "category": "",
           "available": true,
-          "close": 7287.21,
-          "change": 90.61,
-          "change_pct": 1.26,
+          "close": 7301.33,
+          "change": 104.73,
+          "change_pct": 1.46,
           "date": "2026-12-18",
           "source": "yfinance"
         },
@@ -28,9 +28,9 @@
           "type": "index",
           "category": "",
           "available": true,
-          "close": 24732.47,
-          "change": 312.29,
-          "change_pct": 1.28,
+          "close": 24888.18,
+          "change": 468.0,
+          "change_pct": 1.92,
           "date": "2026-12-18",
           "source": "yfinance"
         },
@@ -40,9 +40,9 @@
           "type": "index",
           "category": "",
           "available": true,
-          "close": 49634.09,
-          "change": 660.3,
-          "change_pct": 1.35,
+          "close": 49574.63,
+          "change": 600.84,
+          "change_pct": 1.23,
           "date": "2026-12-18",
           "source": "yfinance"
         },
@@ -52,9 +52,9 @@
           "type": "stock",
           "category": "AI芯片",
           "available": true,
-          "close": 138.78,
-          "change": 1.01,
-          "change_pct": 0.73,
+          "close": 141.22,
+          "change": 3.45,
+          "change_pct": 2.5,
           "date": "2026-12-18",
           "source": "yfinance"
         },
@@ -64,9 +64,9 @@
           "type": "stock",
           "category": "AI芯片",
           "available": true,
-          "close": 389.89,
-          "change": 0.84,
-          "change_pct": 0.22,
+          "close": 391.05,
+          "change": 2.0,
+          "change_pct": 0.51,
           "date": "2026-12-18",
           "source": "yfinance"
         },
@@ -76,9 +76,9 @@
           "type": "stock",
           "category": "存储",
           "available": true,
-          "close": 792.6,
-          "change": -67.21,
-          "change_pct": -7.82,
+          "close": 806.37,
+          "change": -53.44,
+          "change_pct": -6.22,
           "date": "2026-12-18",
           "source": "yfinance"
         },
@@ -88,9 +88,9 @@
           "type": "stock",
           "category": "存储",
           "available": true,
-          "close": 359.26,
-          "change": -20.77,
-          "change_pct": -5.47,
+          "close": 365.1,
+          "change": -14.93,
+          "change_pct": -3.93,
           "date": "2026-12-18",
           "source": "yfinance"
         },
@@ -100,9 +100,9 @@
           "type": "stock",
           "category": "存储",
           "available": true,
-          "close": 88.4,
-          "change": -8.15,
-          "change_pct": -8.44,
+          "close": 92.32,
+          "change": -4.23,
+          "change_pct": -4.38,
           "date": "2026-12-18",
           "source": "yfinance"
         },
@@ -112,9 +112,9 @@
           "type": "stock",
           "category": "大模型",
           "available": true,
-          "close": 448.23,
-          "change": 9.02,
-          "change_pct": 2.05,
+          "close": 452.15,
+          "change": 12.95,
+          "change_pct": 2.95,
           "date": "2026-12-18",
           "source": "yfinance"
         },
@@ -124,9 +124,9 @@
           "type": "stock",
           "category": "大模型",
           "available": true,
-          "close": 282.39,
-          "change": 2.47,
-          "change_pct": 0.88,
+          "close": 282.49,
+          "change": 2.57,
+          "change_pct": 0.92,
           "date": "2026-12-18",
           "source": "yfinance"
         },
@@ -136,9 +136,9 @@
           "type": "stock",
           "category": "大模型",
           "available": true,
-          "close": 713.9,
-          "change": 10.1,
-          "change_pct": 1.44,
+          "close": 712.46,
+          "change": 8.66,
+          "change_pct": 1.23,
           "date": "2026-12-18",
           "source": "yfinance"
         },
@@ -148,9 +148,9 @@
           "type": "stock",
           "category": "光模块",
           "available": true,
-          "close": 293.15,
-          "change": 5.78,
-          "change_pct": 2.01,
+          "close": 293.34,
+          "change": 5.97,
+          "change_pct": 2.08,
           "date": "2026-12-18",
           "source": "yfinance"
         },
@@ -160,9 +160,9 @@
           "type": "stock",
           "category": "光模块",
           "available": true,
-          "close": 688.14,
-          "change": -11.28,
-          "change_pct": -1.61,
+          "close": 691.19,
+          "change": -8.23,
+          "change_pct": -1.18,
           "date": "2026-12-18",
           "source": "yfinance"
         }
@@ -513,9 +513,9 @@
       "symbol": "CNY=X",
       "name": "美元/人民币",
       "pair": "USD/CNY",
-      "rate": 6.694,
-      "change": -0.017,
-      "change_pct": -0.25,
+      "rate": 6.695,
+      "change": -0.016,
+      "change_pct": -0.24,
       "date": "2026-12-18",
       "history": [
         [
@@ -640,7 +640,7 @@
         ],
         [
           "2026-12-18",
-          6.694
+          6.695
         ]
       ]
     },
@@ -648,9 +648,9 @@
       "symbol": "JPY=X",
       "name": "美元/日元",
       "pair": "USD/JPY",
-      "rate": 161.6,
-      "change": -0.542,
-      "change_pct": -0.33,
+      "rate": 161.79,
+      "change": -0.351,
+      "change_pct": -0.22,
       "date": "2026-12-18",
       "history": [
         [
@@ -775,7 +775,7 @@
         ],
         [
           "2026-12-18",
-          161.6
+          161.79
         ]
       ]
     },
@@ -783,9 +783,9 @@
       "symbol": "KRW=X",
       "name": "美元/韩元",
       "pair": "USD/KRW",
-      "rate": 1341.18,
-      "change": -12.02,
-      "change_pct": -0.89,
+      "rate": 1342.0,
+      "change": -11.2,
+      "change_pct": -0.83,
       "date": "2026-12-18",
       "history": [
         [
@@ -910,7 +910,7 @@
         ],
         [
           "2026-12-18",
-          1341.18
+          1342.0
         ]
       ]
     }
@@ -922,22 +922,22 @@
         "name": "英伟达",
         "news": [
           {
-            "title": "十三部门联合发布《核技术应用产业发展指导意见》 上市公司着力培育核技术应用",
-            "source": "证券日报",
-            "time": "2026-12-19 01:22",
-            "link": "https://finance.eastmoney.com/a/202612193959466897.html"
+            "title": "美国总统特朗普表示 通过代表与英伟达CEO黄仁勋交谈",
+            "source": "财联社",
+            "time": "2026-12-19 05:40",
+            "link": "https://finance.eastmoney.com/a/202612193959495853.html"
           },
           {
-            "title": "九部门对外发布《国家人形机器人产业标准体系建设指南（2026版）》 人形机器人产业标准先行体系护航",
-            "source": "证券日报",
-            "time": "2026-12-19 01:22",
-            "link": "https://finance.eastmoney.com/a/202612193959465096.html"
+            "title": "美股收盘：三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
+            "source": "第一财经",
+            "time": "2026-12-19 05:24",
+            "link": "https://finance.eastmoney.com/a/202612193959494275.html"
           },
           {
-            "title": "山东加速推进“AI+磁悬浮”融合发展",
-            "source": "证券日报",
-            "time": "2026-12-19 01:22",
-            "link": "https://finance.eastmoney.com/a/202612193959465170.html"
+            "title": "纳斯达克中国金龙指数收涨0.60%",
+            "source": "东方财富Choice数据",
+            "time": "2026-12-19 05:01",
+            "link": "https://finance.eastmoney.com/a/202612193959484570.html"
           }
         ]
       },
@@ -945,6 +945,12 @@
         "symbol": "AVGO",
         "name": "博通",
         "news": [
+          {
+            "title": "美国AI泡沫真会破吗",
+            "source": "经济日报",
+            "time": "2026-12-19 04:26",
+            "link": "https://finance.eastmoney.com/a/202612193959479448.html"
+          },
           {
             "title": "费城半导体指数跌幅收窄至不足0.1%",
             "source": "第一财经",
@@ -956,12 +962,6 @@
             "source": "21世纪经济报道",
             "time": "2026-12-18 23:21",
             "link": "https://finance.eastmoney.com/a/202612183959431827.html"
-          },
-          {
-            "title": "美股费城半导体指数跌超3%",
-            "source": "每日经济新闻",
-            "time": "2026-12-18 23:17",
-            "link": "https://finance.eastmoney.com/a/202612183959426830.html"
           }
         ]
       },
@@ -970,22 +970,22 @@
         "name": "美光科技",
         "news": [
           {
-            "title": "美股三大指数均涨超1% Anthropic股价续创新高",
+            "title": "美股收盘：三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
+            "source": "第一财经",
+            "time": "2026-12-19 05:24",
+            "link": "https://finance.eastmoney.com/a/202612193959494275.html"
+          },
+          {
+            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
             "source": "东方财富Choice数据",
-            "time": "2026-12-19 00:52",
+            "time": "2026-12-19 05:00",
+            "link": "https://finance.eastmoney.com/a/202612193959484035.html"
+          },
+          {
+            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
+            "source": "东方财富Choice数据",
+            "time": "2026-12-19 05:00",
             "link": "https://finance.eastmoney.com/a/202612183959392114.html"
-          },
-          {
-            "title": "美光科技、闪迪双双跌超11%",
-            "source": "界面新闻",
-            "time": "2026-12-18 23:48",
-            "link": "https://finance.eastmoney.com/a/202612183959449937.html"
-          },
-          {
-            "title": "今夜！美股 直线拉升",
-            "source": "中国基金报",
-            "time": "2026-12-18 23:41",
-            "link": "https://finance.eastmoney.com/a/202612183959443887.html"
           }
         ]
       },
@@ -994,22 +994,22 @@
         "name": "西部数据",
         "news": [
           {
-            "title": "美股三大指数均涨超1% Anthropic股价续创新高",
+            "title": "美股收盘：三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
+            "source": "第一财经",
+            "time": "2026-12-19 05:24",
+            "link": "https://finance.eastmoney.com/a/202612193959494275.html"
+          },
+          {
+            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
             "source": "东方财富Choice数据",
-            "time": "2026-12-19 00:52",
+            "time": "2026-12-19 05:00",
+            "link": "https://finance.eastmoney.com/a/202612193959484035.html"
+          },
+          {
+            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
+            "source": "东方财富Choice数据",
+            "time": "2026-12-19 05:00",
             "link": "https://finance.eastmoney.com/a/202612183959392114.html"
-          },
-          {
-            "title": "今夜！美股 直线拉升",
-            "source": "中国基金报",
-            "time": "2026-12-18 23:41",
-            "link": "https://finance.eastmoney.com/a/202612183959443887.html"
-          },
-          {
-            "title": "美股又在直线拉升了",
-            "source": "中国基金报",
-            "time": "2026-12-18 23:37",
-            "link": "https://forex.eastmoney.com/a/202612183959446837.html"
           }
         ]
       },
@@ -1018,22 +1018,22 @@
         "name": "闪迪",
         "news": [
           {
-            "title": "美股三大指数均涨超1% Anthropic股价续创新高",
+            "title": "美股收盘：三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
+            "source": "第一财经",
+            "time": "2026-12-19 05:24",
+            "link": "https://finance.eastmoney.com/a/202612193959494275.html"
+          },
+          {
+            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
             "source": "东方财富Choice数据",
-            "time": "2026-12-19 00:52",
+            "time": "2026-12-19 05:00",
+            "link": "https://finance.eastmoney.com/a/202612193959484035.html"
+          },
+          {
+            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
+            "source": "东方财富Choice数据",
+            "time": "2026-12-19 05:00",
             "link": "https://finance.eastmoney.com/a/202612183959392114.html"
-          },
-          {
-            "title": "美光科技、闪迪双双跌超11%",
-            "source": "界面新闻",
-            "time": "2026-12-18 23:48",
-            "link": "https://finance.eastmoney.com/a/202612183959449937.html"
-          },
-          {
-            "title": "今夜！美股 直线拉升",
-            "source": "中国基金报",
-            "time": "2026-12-18 23:41",
-            "link": "https://finance.eastmoney.com/a/202612183959443887.html"
           }
         ]
       },
@@ -1042,21 +1042,21 @@
         "name": "微软",
         "news": [
           {
-            "title": "美股科技七巨头全线上涨",
+            "title": "美股收盘：三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
             "source": "第一财经",
-            "time": "2026-12-19 01:12",
-            "link": "https://finance.eastmoney.com/a/202612193959462922.html"
+            "time": "2026-12-19 05:24",
+            "link": "https://finance.eastmoney.com/a/202612193959494275.html"
           },
           {
-            "title": "微软：将关键产品和服务向混合密码技术过渡的目标时间从2029年底提前至2027年底",
-            "source": "财联社",
-            "time": "2026-12-19 01:01",
-            "link": "https://finance.eastmoney.com/a/202612193959461963.html"
-          },
-          {
-            "title": "美股三大指数均涨超1% Anthropic股价续创新高",
+            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
             "source": "东方财富Choice数据",
-            "time": "2026-12-19 00:52",
+            "time": "2026-12-19 05:00",
+            "link": "https://finance.eastmoney.com/a/202612193959484035.html"
+          },
+          {
+            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
+            "source": "东方财富Choice数据",
+            "time": "2026-12-19 05:00",
             "link": "https://finance.eastmoney.com/a/202612183959392114.html"
           }
         ]
@@ -1066,22 +1066,22 @@
         "name": "谷歌",
         "news": [
           {
-            "title": "美股科技七巨头全线上涨",
+            "title": "美股收盘：三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
             "source": "第一财经",
-            "time": "2026-12-19 01:12",
-            "link": "https://finance.eastmoney.com/a/202612193959462922.html"
+            "time": "2026-12-19 05:24",
+            "link": "https://finance.eastmoney.com/a/202612193959494275.html"
           },
           {
-            "title": "谷歌推出Gemini Helium AI模型 可将部分编程任务成本降低20%至30%",
-            "source": "财联社",
-            "time": "2026-12-19 00:11",
-            "link": "https://finance.eastmoney.com/a/202612193959453730.html"
+            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
+            "source": "东方财富Choice数据",
+            "time": "2026-12-19 05:00",
+            "link": "https://finance.eastmoney.com/a/202612193959484035.html"
           },
           {
-            "title": "美股芯片股重挫，美光跌近9%，闪迪跌超7%，SK海力士跌超5%，中概股直线拉升，小牛电动涨超7%",
-            "source": "21世纪经济报道",
-            "time": "2026-12-18 23:21",
-            "link": "https://finance.eastmoney.com/a/202612183959431827.html"
+            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
+            "source": "东方财富Choice数据",
+            "time": "2026-12-19 05:00",
+            "link": "https://finance.eastmoney.com/a/202612183959392114.html"
           }
         ]
       },
@@ -1236,22 +1236,22 @@
         "name": "MiniMax",
         "news": [
           {
+            "title": "这批90后接管中国AI",
+            "source": "中国经营网",
+            "time": "2026-12-19 03:49",
+            "link": "https://finance.eastmoney.com/a/202612193959476222.html"
+          },
+          {
+            "title": "华为昇腾概念股被引爆 中期或延续结构性上涨",
+            "source": "中国经营网",
+            "time": "2026-12-19 03:13",
+            "link": "https://finance.eastmoney.com/a/202612193959474812.html"
+          },
+          {
             "title": "“国模配国芯”“国芯训国模”正在加速双向奔赴",
             "source": "中国经营报",
             "time": "2026-12-18 21:27",
             "link": "https://finance.eastmoney.com/a/202612183959300053.html"
-          },
-          {
-            "title": "AI进化速递丨AI推理与训练平台Fireworks已宣布上线MiniMax M4",
-            "source": "第一财经",
-            "time": "2026-12-18 20:41",
-            "link": "https://finance.eastmoney.com/a/202612183959297738.html"
-          },
-          {
-            "title": "MiniMax M4上线Fireworks 专业智能指数领跑开源模型",
-            "source": "上海证券报·中国证券网",
-            "time": "2026-12-18 19:16",
-            "link": "https://finance.eastmoney.com/a/202612183959197755.html"
           }
         ]
       },
@@ -1284,22 +1284,22 @@
         "name": "小米集团",
         "news": [
           {
-            "title": "十三部门联合发布《核技术应用产业发展指导意见》 上市公司着力培育核技术应用",
-            "source": "证券日报",
-            "time": "2026-12-19 01:22",
-            "link": "https://finance.eastmoney.com/a/202612193959466897.html"
+            "title": "纳斯达克中国金龙指数收涨0.60%",
+            "source": "东方财富Choice数据",
+            "time": "2026-12-19 05:01",
+            "link": "https://finance.eastmoney.com/a/202612193959484570.html"
           },
           {
-            "title": "以融促产、以产兴融 财务公司当好产业链上的“资金管家”",
-            "source": "证券日报",
-            "time": "2026-12-19 01:21",
-            "link": "https://finance.eastmoney.com/a/202612193959467362.html"
+            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
+            "source": "东方财富Choice数据",
+            "time": "2026-12-19 05:00",
+            "link": "https://finance.eastmoney.com/a/202612183959392114.html"
           },
           {
-            "title": "因地制宜、创新实践 住房“以旧换新”通道日益畅通",
-            "source": "证券日报",
-            "time": "2026-12-19 01:09",
-            "link": "https://finance.eastmoney.com/a/202612193959465430.html"
+            "title": "全球债务刷新纪录带来多重风险",
+            "source": "经济日报",
+            "time": "2026-12-19 04:26",
+            "link": "https://bond.eastmoney.com/a/202612193959479133.html"
           }
         ]
       }
@@ -1310,9 +1310,9 @@
         "name": "三星电子",
         "news": [
           {
-            "title": "美股三大指数均涨超1% Anthropic股价续创新高",
+            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
             "source": "东方财富Choice数据",
-            "time": "2026-12-19 00:52",
+            "time": "2026-12-19 05:00",
             "link": "https://finance.eastmoney.com/a/202612183959392114.html"
           },
           {
@@ -1334,22 +1334,22 @@
         "name": "SK海力士",
         "news": [
           {
-            "title": "美股三大指数均涨超1% Anthropic股价续创新高",
+            "title": "美股收盘：三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
+            "source": "第一财经",
+            "time": "2026-12-19 05:24",
+            "link": "https://finance.eastmoney.com/a/202612193959494275.html"
+          },
+          {
+            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
             "source": "东方财富Choice数据",
-            "time": "2026-12-19 00:52",
+            "time": "2026-12-19 05:00",
+            "link": "https://finance.eastmoney.com/a/202612193959484035.html"
+          },
+          {
+            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
+            "source": "东方财富Choice数据",
+            "time": "2026-12-19 05:00",
             "link": "https://finance.eastmoney.com/a/202612183959392114.html"
-          },
-          {
-            "title": "今夜！美股 直线拉升",
-            "source": "中国基金报",
-            "time": "2026-12-18 23:41",
-            "link": "https://finance.eastmoney.com/a/202612183959443887.html"
-          },
-          {
-            "title": "美股又在直线拉升了",
-            "source": "中国基金报",
-            "time": "2026-12-18 23:37",
-            "link": "https://forex.eastmoney.com/a/202612183959446837.html"
           }
         ]
       },
@@ -1358,22 +1358,22 @@
         "name": "韩美半导体",
         "news": [
           {
-            "title": "半导体领域并购意在强链补链",
-            "source": "证券日报",
-            "time": "2026-12-19 01:22",
-            "link": "https://finance.eastmoney.com/a/202612193959466678.html"
+            "title": "经合组织最新报告显示—— 世界经济韧性超预期但缓冲减弱",
+            "source": "经济日报",
+            "time": "2026-12-19 04:26",
+            "link": "https://finance.eastmoney.com/a/202612193959480677.html"
           },
           {
-            "title": "AI推动显示产业分化 落地能力成关键",
-            "source": "证券日报",
-            "time": "2026-12-19 01:22",
-            "link": "https://finance.eastmoney.com/a/202612193959466356.html"
+            "title": "西方语境陷阱困不住“中国制造”",
+            "source": "经济日报",
+            "time": "2026-12-19 04:26",
+            "link": "https://finance.eastmoney.com/a/202612193959480393.html"
           },
           {
-            "title": "天数智芯副总裁邹翾：国产图形处理器竞争走向系统级交付",
-            "source": "证券日报",
-            "time": "2026-12-19 01:22",
-            "link": "https://finance.eastmoney.com/a/202612193959466577.html"
+            "title": "美国AI泡沫真会破吗",
+            "source": "经济日报",
+            "time": "2026-12-19 04:26",
+            "link": "https://finance.eastmoney.com/a/202612193959479448.html"
           }
         ]
       },
