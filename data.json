@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18 06:13:05",
-  "updated_iso": "2026-12-18T06:13:05+08:00",
+  "updated": "2026-12-18 08:54:37",
+  "updated_iso": "2026-12-18T08:54:37+08:00",
   "timezone": "Asia/Shanghai",
   "markets": [
     {
@@ -171,7 +171,7 @@
     {
       "key": "hk",
       "name": "港股",
-      "data_date": "2026-12-17",
+      "data_date": "2026-12-18",
       "expected_date": "2026-12-17",
       "stale": false,
       "items": [
@@ -184,8 +184,8 @@
           "close": 21872.67,
           "change": -84.14,
           "change_pct": -0.38,
-          "date": "2026-12-17",
-          "source": "sina"
+          "date": "2026-12-18",
+          "source": "yfinance"
         },
         {
           "symbol": "^HSTECH",
@@ -276,7 +276,7 @@
     {
       "key": "kr",
       "name": "韩股",
-      "data_date": "2026-12-17",
+      "data_date": "2026-12-18",
       "expected_date": "2026-12-17",
       "stale": false,
       "items": [
@@ -286,10 +286,10 @@
           "type": "index",
           "category": "",
           "available": true,
-          "close": 5153.66,
-          "change": 113.97,
-          "change_pct": 2.26,
-          "date": "2026-12-17",
+          "close": 5177.14,
+          "change": 137.45,
+          "change_pct": 2.73,
+          "date": "2026-12-18",
           "source": "yfinance"
         },
         {
@@ -298,10 +298,10 @@
           "type": "index",
           "category": "",
           "available": true,
-          "close": 743.46,
-          "change": 10.94,
-          "change_pct": 1.49,
-          "date": "2026-12-17",
+          "close": 751.22,
+          "change": 18.7,
+          "change_pct": 2.55,
+          "date": "2026-12-18",
           "source": "yfinance"
         },
         {
@@ -310,10 +310,10 @@
           "type": "stock",
           "category": "存储",
           "available": true,
-          "close": 179000.0,
-          "change": 5000.0,
-          "change_pct": 2.87,
-          "date": "2026-12-17",
+          "close": 178900.0,
+          "change": -100.0,
+          "change_pct": -0.06,
+          "date": "2026-12-18",
           "source": "yfinance"
         },
         {
@@ -322,10 +322,10 @@
           "type": "stock",
           "category": "存储",
           "available": true,
-          "close": 1224000.0,
-          "change": 48000.0,
-          "change_pct": 4.08,
-          "date": "2026-12-17",
+          "close": 1228000.0,
+          "change": 4000.0,
+          "change_pct": 0.33,
+          "date": "2026-12-18",
           "source": "yfinance"
         },
         {
@@ -334,10 +334,10 @@
           "type": "stock",
           "category": "AI芯片",
           "available": true,
-          "close": 179600.0,
-          "change": 8300.0,
-          "change_pct": 4.85,
-          "date": "2026-12-17",
+          "close": 179800.0,
+          "change": 200.0,
+          "change_pct": 0.11,
+          "date": "2026-12-18",
           "source": "yfinance"
         },
         {
@@ -346,10 +346,10 @@
           "type": "stock",
           "category": "大模型",
           "available": true,
-          "close": 149200.0,
-          "change": 1500.0,
-          "change_pct": 1.02,
-          "date": "2026-12-17",
+          "close": 150200.0,
+          "change": 1000.0,
+          "change_pct": 0.67,
+          "date": "2026-12-18",
           "source": "yfinance"
         }
       ]
@@ -357,7 +357,7 @@
     {
       "key": "cn",
       "name": "A股",
-      "data_date": "2026-12-17",
+      "data_date": "2026-12-18",
       "expected_date": "2026-12-17",
       "stale": false,
       "items": [
@@ -370,8 +370,8 @@
           "close": 3616.04,
           "change": -6.1,
           "change_pct": -0.17,
-          "date": "2026-12-17",
-          "source": "sina"
+          "date": "2026-12-18",
+          "source": "yfinance"
         },
         {
           "symbol": "000688.SS",
@@ -513,15 +513,11 @@
       "symbol": "CNY=X",
       "name": "美元/人民币",
       "pair": "USD/CNY",
-      "rate": 6.6975,
-      "change": -0.0029,
-      "change_pct": -0.04,
-      "date": "2026-12-17",
+      "rate": 6.7047,
+      "change": -0.0063,
+      "change_pct": -0.09,
+      "date": "2026-12-18",
       "history": [
-        [
-          "2026-11-05",
-          6.6731
-        ],
         [
           "2026-11-06",
           6.688
@@ -640,7 +636,11 @@
         ],
         [
           "2026-12-17",
-          6.6975
+          6.711
+        ],
+        [
+          "2026-12-18",
+          6.7047
         ]
       ]
     },
@@ -648,15 +648,11 @@
       "symbol": "JPY=X",
       "name": "美元/日元",
       "pair": "USD/JPY",
-      "rate": 161.52,
-      "change": -0.275,
-      "change_pct": -0.17,
-      "date": "2026-12-17",
+      "rate": 161.3,
+      "change": -0.843,
+      "change_pct": -0.52,
+      "date": "2026-12-18",
       "history": [
-        [
-          "2026-11-05",
-          158.36
-        ],
         [
           "2026-11-06",
           157.5
@@ -775,7 +771,11 @@
         ],
         [
           "2026-12-17",
-          161.52
+          162.14
+        ],
+        [
+          "2026-12-18",
+          161.3
         ]
       ]
     },
@@ -783,15 +783,11 @@
       "symbol": "KRW=X",
       "name": "美元/韩元",
       "pair": "USD/KRW",
-      "rate": 1339.93,
-      "change": -0.96,
-      "change_pct": -0.07,
-      "date": "2026-12-17",
+      "rate": 1337.8,
+      "change": -15.4,
+      "change_pct": -1.14,
+      "date": "2026-12-18",
       "history": [
-        [
-          "2026-11-05",
-          1340.07
-        ],
         [
           "2026-11-06",
           1356.34
@@ -910,7 +906,11 @@
         ],
         [
           "2026-12-17",
-          1339.93
+          1353.2
+        ],
+        [
+          "2026-12-18",
+          1337.8
         ]
       ]
     }
@@ -922,22 +922,22 @@
         "name": "英伟达",
         "news": [
           {
-            "title": "纳指飙涨4.1%，英伟达市值一夜增2.4万亿元；国际油价大涨4%；伊朗外长：不会屈服；食安办挂牌督办哈尔滨屠宰销售濒死猪肉丨每经早参",
-            "source": "每日经济新闻",
-            "time": "2026-12-18 06:06",
-            "link": "https://forex.eastmoney.com/a/202612183958350822.html"
+            "title": "美股盘后速递：三大股指期货集体下跌，纳指期货跌0.87%，英伟达跌超2%；存储芯片、光通信股盘后大跌，美光跌超7%，Lumentum跌超3%",
+            "source": "中新经纬",
+            "time": "2026-12-18 08:47",
+            "link": "https://finance.eastmoney.com/a/202612183958606468.html"
           },
           {
-            "title": "周五你需要知道的隔夜全球要闻：美股大涨 英伟达单日市值增加3520亿美元 美光科技将回购计划扩大360亿美元 特朗普重申美联储应该降息",
-            "source": "财联社",
-            "time": "2026-12-18 06:03",
-            "link": "https://forex.eastmoney.com/a/202612183958350048.html"
+            "title": "科技股回暖引领美股反弹：纳指涨超4%，英伟达狂飙近12%",
+            "source": "澎湃新闻",
+            "time": "2026-12-18 08:47",
+            "link": "https://finance.eastmoney.com/a/202612183958605575.html"
           },
           {
-            "title": "西班牙橄榄油面临两难调控抉择",
-            "source": "经济日报",
-            "time": "2026-12-18 06:03",
-            "link": "https://finance.eastmoney.com/a/202612183958350148.html"
+            "title": "财闻早知道丨美光科技营收暴增366%，日本央行今议息",
+            "source": "财闻",
+            "time": "2026-12-18 08:46",
+            "link": "https://forex.eastmoney.com/a/202612183958604424.html"
           }
         ]
       },
@@ -946,22 +946,22 @@
         "name": "博通",
         "news": [
           {
-            "title": "纳指飙涨4.1%，英伟达市值一夜增2.4万亿元；国际油价大涨4%；伊朗外长：不会屈服；食安办挂牌督办哈尔滨屠宰销售濒死猪肉丨每经早参",
-            "source": "每日经济新闻",
-            "time": "2026-12-18 06:06",
-            "link": "https://forex.eastmoney.com/a/202612183958350822.html"
+            "title": "科技股回暖引领美股反弹：纳指涨超4%，英伟达狂飙近12%",
+            "source": "澎湃新闻",
+            "time": "2026-12-18 08:47",
+            "link": "https://finance.eastmoney.com/a/202612183958605575.html"
           },
           {
-            "title": "费城半导体指数涨近8%，英伟达涨超12%",
-            "source": "第一财经",
-            "time": "2026-12-18 04:26",
-            "link": "https://finance.eastmoney.com/a/202612183958328252.html"
+            "title": "财闻早知道丨美光科技营收暴增366%，日本央行今议息",
+            "source": "财闻",
+            "time": "2026-12-18 08:46",
+            "link": "https://forex.eastmoney.com/a/202612183958604424.html"
           },
           {
-            "title": "费城半导体指数日内涨幅扩大至8%",
-            "source": "财联社",
-            "time": "2026-12-18 04:12",
-            "link": "https://finance.eastmoney.com/a/202612183958325059.html"
+            "title": "美股全线上涨！特朗普：美联储应降息",
+            "source": "国际金融报",
+            "time": "2026-12-18 08:41",
+            "link": "https://forex.eastmoney.com/a/202612183958603570.html"
           }
         ]
       },
@@ -970,22 +970,22 @@
         "name": "美光科技",
         "news": [
           {
-            "title": "周五你需要知道的隔夜全球要闻：美股大涨 英伟达单日市值增加3520亿美元 美光科技将回购计划扩大360亿美元 特朗普重申美联储应该降息",
-            "source": "财联社",
-            "time": "2026-12-18 06:03",
-            "link": "https://forex.eastmoney.com/a/202612183958350048.html"
+            "title": "美股盘后速递：三大股指期货集体下跌，纳指期货跌0.87%，英伟达跌超2%；存储芯片、光通信股盘后大跌，美光跌超7%，Lumentum跌超3%",
+            "source": "中新经纬",
+            "time": "2026-12-18 08:47",
+            "link": "https://finance.eastmoney.com/a/202612183958606468.html"
           },
           {
-            "title": "美光豪掷250亿美元布局HBM先进封装！溢价20%入股碳化硅巨头",
-            "source": "财联社",
-            "time": "2026-12-18 05:33",
-            "link": "https://finance.eastmoney.com/a/202612173958291883.html"
+            "title": "财闻早知道丨美光科技营收暴增366%，日本央行今议息",
+            "source": "财闻",
+            "time": "2026-12-18 08:46",
+            "link": "https://forex.eastmoney.com/a/202612183958604424.html"
           },
           {
-            "title": "美光科技：预计2027年美光NAND闪存出货量增幅将低于行业平均水平",
-            "source": "财联社",
-            "time": "2026-12-18 05:24",
-            "link": "https://finance.eastmoney.com/a/202612183958339883.html"
+            "title": "美股盘后速递：暴涨收盘，形势突变，三大股指期货集体下跌，英伟达跌超2%",
+            "source": "中新经纬",
+            "time": "2026-12-18 08:38",
+            "link": "https://finance.eastmoney.com/a/202612183958602665.html"
           }
         ]
       },
@@ -994,22 +994,22 @@
         "name": "西部数据",
         "news": [
           {
-            "title": "美股AI概念股走强，希捷科技涨超9%，西部数据涨超8%",
-            "source": "第一财经",
-            "time": "2026-12-18 02:06",
-            "link": "https://finance.eastmoney.com/a/202612183958317029.html"
+            "title": "美股盘后速递：三大股指期货集体下跌，纳指期货跌0.87%，英伟达跌超2%；存储芯片、光通信股盘后大跌，美光跌超7%，Lumentum跌超3%",
+            "source": "中新经纬",
+            "time": "2026-12-18 08:47",
+            "link": "https://finance.eastmoney.com/a/202612183958606468.html"
           },
           {
-            "title": "美股芯片股深夜爆发，英伟达狂飙超9%，重磅利好袭来，多只热门中概股走强",
-            "source": "21世纪经济报道",
-            "time": "2026-12-17 23:23",
-            "link": "https://finance.eastmoney.com/a/202612173958279980.html"
+            "title": "财闻早知道丨美光科技营收暴增366%，日本央行今议息",
+            "source": "财闻",
+            "time": "2026-12-18 08:46",
+            "link": "https://forex.eastmoney.com/a/202612183958604424.html"
           },
           {
-            "title": "欧洲央行 加息大消息；英伟达涨超8%；跨年夜火车票今日开抢；人民日报：对濒死猪肉事件必须一查到底丨每经晚参",
-            "source": "每日经济新闻",
-            "time": "2026-12-17 23:22",
-            "link": "https://finance.eastmoney.com/a/202612173958282352.html"
+            "title": "美股盘后速递：暴涨收盘，形势突变，三大股指期货集体下跌，英伟达跌超2%",
+            "source": "中新经纬",
+            "time": "2026-12-18 08:38",
+            "link": "https://finance.eastmoney.com/a/202612183958602665.html"
           }
         ]
       },
@@ -1018,22 +1018,22 @@
         "name": "闪迪",
         "news": [
           {
-            "title": "纳斯达克100 ETF盘后跌0.5%，美光跌5%，闪迪跌3.5%",
-            "source": "每日经济新闻",
-            "time": "2026-12-18 05:40",
-            "link": "https://stock.eastmoney.com/a/202612183958343932.html"
+            "title": "美股盘后速递：三大股指期货集体下跌，纳指期货跌0.87%，英伟达跌超2%；存储芯片、光通信股盘后大跌，美光跌超7%，Lumentum跌超3%",
+            "source": "中新经纬",
+            "time": "2026-12-18 08:47",
+            "link": "https://finance.eastmoney.com/a/202612183958606468.html"
           },
           {
-            "title": "芯片股气势如虹，AMD涨8.91%",
-            "source": "第一财经",
-            "time": "2026-12-18 00:56",
-            "link": "https://finance.eastmoney.com/a/202612183958307768.html"
+            "title": "美股盘后速递：暴涨收盘，形势突变，三大股指期货集体下跌，英伟达跌超2%",
+            "source": "中新经纬",
+            "time": "2026-12-18 08:38",
+            "link": "https://finance.eastmoney.com/a/202612183958602665.html"
           },
           {
-            "title": "美股芯片股深夜爆发，英伟达狂飙超9%，重磅利好袭来，多只热门中概股走强",
+            "title": "美股AI存储板块集体收涨，美光科技涨7.24%丨美股复盘",
             "source": "21世纪经济报道",
-            "time": "2026-12-17 23:23",
-            "link": "https://finance.eastmoney.com/a/202612173958279980.html"
+            "time": "2026-12-18 08:35",
+            "link": "https://finance.eastmoney.com/a/202612183958601557.html"
           }
         ]
       },
@@ -1042,22 +1042,22 @@
         "name": "微软",
         "news": [
           {
-            "title": "纳指飙涨4.1%，英伟达市值一夜增2.4万亿元；国际油价大涨4%；伊朗外长：不会屈服；食安办挂牌督办哈尔滨屠宰销售濒死猪肉丨每经早参",
-            "source": "每日经济新闻",
-            "time": "2026-12-18 06:06",
-            "link": "https://forex.eastmoney.com/a/202612183958350822.html"
+            "title": "美股盘后速递：三大股指期货集体下跌，纳指期货跌0.87%，英伟达跌超2%；存储芯片、光通信股盘后大跌，美光跌超7%，Lumentum跌超3%",
+            "source": "中新经纬",
+            "time": "2026-12-18 08:47",
+            "link": "https://finance.eastmoney.com/a/202612183958606468.html"
           },
           {
-            "title": "费城半导体指数大涨8.6%，科技股全线大涨，AMD涨超11%",
-            "source": "每日经济新闻",
-            "time": "2026-12-18 05:12",
-            "link": "https://finance.eastmoney.com/a/202612183958340747.html"
+            "title": "科技股回暖引领美股反弹：纳指涨超4%，英伟达狂飙近12%",
+            "source": "澎湃新闻",
+            "time": "2026-12-18 08:47",
+            "link": "https://finance.eastmoney.com/a/202612183958605575.html"
           },
           {
-            "title": "美股收盘：三大指数均大幅收涨 英伟达大涨近12%市值增加3520亿美元",
-            "source": "第一财经",
-            "time": "2026-12-18 05:08",
-            "link": "https://finance.eastmoney.com/a/202612183958340694.html"
+            "title": "财闻早知道丨美光科技营收暴增366%，日本央行今议息",
+            "source": "财闻",
+            "time": "2026-12-18 08:46",
+            "link": "https://forex.eastmoney.com/a/202612183958604424.html"
           }
         ]
       },
@@ -1066,22 +1066,22 @@
         "name": "谷歌",
         "news": [
           {
-            "title": "纳指飙涨4.1%，英伟达市值一夜增2.4万亿元；国际油价大涨4%；伊朗外长：不会屈服；食安办挂牌督办哈尔滨屠宰销售濒死猪肉丨每经早参",
-            "source": "每日经济新闻",
-            "time": "2026-12-18 06:06",
-            "link": "https://forex.eastmoney.com/a/202612183958350822.html"
+            "title": "美股盘后速递：三大股指期货集体下跌，纳指期货跌0.87%，英伟达跌超2%；存储芯片、光通信股盘后大跌，美光跌超7%，Lumentum跌超3%",
+            "source": "中新经纬",
+            "time": "2026-12-18 08:47",
+            "link": "https://finance.eastmoney.com/a/202612183958606468.html"
           },
           {
-            "title": "科技早新闻丨邵永高铁全线最长隧道贯通；谷歌因擅自在儿童搜索服务中嵌入AI被罚",
-            "source": "科技日报",
-            "time": "2026-12-18 06:05",
-            "link": "https://finance.eastmoney.com/a/202612183958349528.html"
+            "title": "科技股回暖引领美股反弹：纳指涨超4%，英伟达狂飙近12%",
+            "source": "澎湃新闻",
+            "time": "2026-12-18 08:47",
+            "link": "https://finance.eastmoney.com/a/202612183958605575.html"
           },
           {
-            "title": "12月18日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
-            "source": "东方财富研究中心",
-            "time": "2026-12-18 06:03",
-            "link": "https://finance.eastmoney.com/a/202612183958334819.html"
+            "title": "财闻早知道丨美光科技营收暴增366%，日本央行今议息",
+            "source": "财闻",
+            "time": "2026-12-18 08:46",
+            "link": "https://forex.eastmoney.com/a/202612183958604424.html"
           }
         ]
       },
@@ -1090,22 +1090,22 @@
         "name": "Meta",
         "news": [
           {
-            "title": "纳指飙涨4.1%，英伟达市值一夜增2.4万亿元；国际油价大涨4%；伊朗外长：不会屈服；食安办挂牌督办哈尔滨屠宰销售濒死猪肉丨每经早参",
-            "source": "每日经济新闻",
-            "time": "2026-12-18 06:06",
-            "link": "https://forex.eastmoney.com/a/202612183958350822.html"
+            "title": "美股盘后速递：三大股指期货集体下跌，纳指期货跌0.87%，英伟达跌超2%；存储芯片、光通信股盘后大跌，美光跌超7%，Lumentum跌超3%",
+            "source": "中新经纬",
+            "time": "2026-12-18 08:47",
+            "link": "https://finance.eastmoney.com/a/202612183958606468.html"
           },
           {
-            "title": "周五你需要知道的隔夜全球要闻：美股大涨 英伟达单日市值增加3520亿美元 美光科技将回购计划扩大360亿美元 特朗普重申美联储应该降息",
-            "source": "财联社",
-            "time": "2026-12-18 06:03",
-            "link": "https://forex.eastmoney.com/a/202612183958350048.html"
+            "title": "财闻早知道丨美光科技营收暴增366%，日本央行今议息",
+            "source": "财闻",
+            "time": "2026-12-18 08:46",
+            "link": "https://forex.eastmoney.com/a/202612183958604424.html"
           },
           {
-            "title": "费城半导体指数大涨8.6%，科技股全线大涨，AMD涨超11%",
-            "source": "每日经济新闻",
-            "time": "2026-12-18 05:12",
-            "link": "https://finance.eastmoney.com/a/202612183958340747.html"
+            "title": "美股盘后速递：暴涨收盘，形势突变，三大股指期货集体下跌，英伟达跌超2%",
+            "source": "中新经纬",
+            "time": "2026-12-18 08:38",
+            "link": "https://finance.eastmoney.com/a/202612183958602665.html"
           }
         ]
       },
@@ -1114,22 +1114,22 @@
         "name": "Coherent",
         "news": [
           {
-            "title": "美股芯片股深夜爆发，英伟达狂飙超9%，重磅利好袭来，多只热门中概股走强",
-            "source": "21世纪经济报道",
-            "time": "2026-12-17 23:23",
-            "link": "https://finance.eastmoney.com/a/202612173958279980.html"
+            "title": "美股盘后速递：三大股指期货集体下跌，纳指期货跌0.87%，英伟达跌超2%；存储芯片、光通信股盘后大跌，美光跌超7%，Lumentum跌超3%",
+            "source": "中新经纬",
+            "time": "2026-12-18 08:47",
+            "link": "https://finance.eastmoney.com/a/202612183958606468.html"
           },
           {
-            "title": "美股科技股全线上涨 英伟达涨超8% 纳指涨幅扩大至3%",
+            "title": "财闻早知道丨美光科技营收暴增366%，日本央行今议息",
             "source": "财闻",
-            "time": "2026-12-17 23:13",
-            "link": "https://finance.eastmoney.com/a/202612173958275651.html"
+            "time": "2026-12-18 08:46",
+            "link": "https://forex.eastmoney.com/a/202612183958604424.html"
           },
           {
-            "title": "美股科技股涨幅扩大 英伟达涨超8%",
-            "source": "每日经济新闻",
-            "time": "2026-12-17 23:12",
-            "link": "https://finance.eastmoney.com/a/202612173958278868.html"
+            "title": "美股盘后速递：暴涨收盘，形势突变，三大股指期货集体下跌，英伟达跌超2%",
+            "source": "中新经纬",
+            "time": "2026-12-18 08:38",
+            "link": "https://finance.eastmoney.com/a/202612183958602665.html"
           }
         ]
       },
@@ -1138,22 +1138,22 @@
         "name": "Lumentum",
         "news": [
           {
-            "title": "纳斯达克100 ETF盘后跌0.5%，美光跌5%，闪迪跌3.5%",
-            "source": "每日经济新闻",
-            "time": "2026-12-18 05:40",
-            "link": "https://stock.eastmoney.com/a/202612183958343932.html"
+            "title": "美股盘后速递：三大股指期货集体下跌，纳指期货跌0.87%，英伟达跌超2%；存储芯片、光通信股盘后大跌，美光跌超7%，Lumentum跌超3%",
+            "source": "中新经纬",
+            "time": "2026-12-18 08:47",
+            "link": "https://finance.eastmoney.com/a/202612183958606468.html"
           },
           {
-            "title": "美股芯片股深夜爆发，英伟达狂飙超9%，重磅利好袭来，多只热门中概股走强",
-            "source": "21世纪经济报道",
-            "time": "2026-12-17 23:23",
-            "link": "https://finance.eastmoney.com/a/202612173958279980.html"
-          },
-          {
-            "title": "美股科技股全线上涨 英伟达涨超8% 纳指涨幅扩大至3%",
+            "title": "财闻早知道丨美光科技营收暴增366%，日本央行今议息",
             "source": "财闻",
-            "time": "2026-12-17 23:13",
-            "link": "https://finance.eastmoney.com/a/202612173958275651.html"
+            "time": "2026-12-18 08:46",
+            "link": "https://forex.eastmoney.com/a/202612183958604424.html"
+          },
+          {
+            "title": "美股盘后速递：暴涨收盘，形势突变，三大股指期货集体下跌，英伟达跌超2%",
+            "source": "中新经纬",
+            "time": "2026-12-18 08:38",
+            "link": "https://finance.eastmoney.com/a/202612183958602665.html"
           }
         ]
       }
@@ -1164,6 +1164,12 @@
         "name": "腾讯控股",
         "news": [
           {
+            "title": "早报丨特朗普炮轰美联储，对沃什表现感到失望；英伟达新商业模式曝光，美光追加360亿美元回购；晶存科技今日在港上市",
+            "source": "东方财富(国际)",
+            "time": "2026-12-18 08:04",
+            "link": "https://hk.eastmoney.com/a/202612183958552129.html"
+          },
+          {
             "title": "南向资金今日成交活跃股名单（12月17日）",
             "source": "证券时报网",
             "time": "2026-12-17 22:18",
@@ -1174,12 +1180,6 @@
             "source": "证券时报网",
             "time": "2026-12-17 22:18",
             "link": "https://finance.eastmoney.com/a/202612173958240850.html"
-          },
-          {
-            "title": "2只股近一个月首次上榜港股通成交活跃榜",
-            "source": "证券时报网",
-            "time": "2026-12-17 21:28",
-            "link": "https://finance.eastmoney.com/a/202612173958183553.html"
           }
         ]
       },
@@ -1188,22 +1188,22 @@
         "name": "阿里巴巴",
         "news": [
           {
-            "title": "美股热门中概股多数上涨",
+            "title": "财闻早知道丨美光科技营收暴增366%，日本央行今议息",
+            "source": "财闻",
+            "time": "2026-12-18 08:46",
+            "link": "https://forex.eastmoney.com/a/202612183958604424.html"
+          },
+          {
+            "title": "盘前必读丨美股大涨纳指劲升4.14%；宁德时代注销超12万份股票期权",
             "source": "第一财经",
-            "time": "2026-12-18 02:08",
-            "link": "https://hk.eastmoney.com/a/202612183958317815.html"
+            "time": "2026-12-18 08:06",
+            "link": "https://finance.eastmoney.com/a/202612183958594866.html"
           },
           {
-            "title": "群星闪耀2026：青年科创者弄潮新质生产力",
-            "source": "上海证券报",
-            "time": "2026-12-18 02:07",
-            "link": "https://finance.eastmoney.com/a/202612183958317749.html"
-          },
-          {
-            "title": "阿里MaaS业务ARR何以突飞猛进？",
-            "source": "上海证券报",
-            "time": "2026-12-18 02:06",
-            "link": "https://finance.eastmoney.com/a/202612183958316890.html"
+            "title": "早报丨特朗普炮轰美联储，对沃什表现感到失望；英伟达新商业模式曝光，美光追加360亿美元回购；晶存科技今日在港上市",
+            "source": "东方财富(国际)",
+            "time": "2026-12-18 08:04",
+            "link": "https://hk.eastmoney.com/a/202612183958552129.html"
           }
         ]
       },
@@ -1212,6 +1212,12 @@
         "name": "智谱",
         "news": [
           {
+            "title": "早报丨特朗普炮轰美联储，对沃什表现感到失望；英伟达新商业模式曝光，美光追加360亿美元回购；晶存科技今日在港上市",
+            "source": "东方财富(国际)",
+            "time": "2026-12-18 08:04",
+            "link": "https://hk.eastmoney.com/a/202612183958552129.html"
+          },
+          {
             "title": "群星闪耀2026：青年科创者弄潮新质生产力",
             "source": "上海证券报",
             "time": "2026-12-18 02:07",
@@ -1222,12 +1228,6 @@
             "source": "证券时报网",
             "time": "2026-12-17 22:18",
             "link": "https://finance.eastmoney.com/a/202612173958241441.html"
-          },
-          {
-            "title": "港股通（深）净卖出10.09亿港元",
-            "source": "证券时报网",
-            "time": "2026-12-17 22:18",
-            "link": "https://finance.eastmoney.com/a/202612173958240850.html"
           }
         ]
       },
@@ -1236,22 +1236,22 @@
         "name": "MiniMax",
         "news": [
           {
+            "title": "财闻早知道丨美光科技营收暴增366%，日本央行今议息",
+            "source": "财闻",
+            "time": "2026-12-18 08:46",
+            "link": "https://forex.eastmoney.com/a/202612183958604424.html"
+          },
+          {
+            "title": "从5.67万亿再出发，全球GDP第五城市的“五核俱强”雄心藏不住了",
+            "source": "上观新闻",
+            "time": "2026-12-18 08:01",
+            "link": "https://finance.eastmoney.com/a/202612183958577512.html"
+          },
+          {
             "title": "AI一年走完传统游戏十年路？中国游戏产业年会在上海举行，透露三个信号",
             "source": "上观新闻",
             "time": "2026-12-18 05:30",
             "link": "https://finance.eastmoney.com/a/202612183958341686.html"
-          },
-          {
-            "title": "群星闪耀2026：青年科创者弄潮新质生产力",
-            "source": "上海证券报",
-            "time": "2026-12-18 02:07",
-            "link": "https://finance.eastmoney.com/a/202612183958317749.html"
-          },
-          {
-            "title": "徐汇游戏产业今年营收约780亿元，他们亮出游戏产业政策生态“组合拳”",
-            "source": "上观新闻",
-            "time": "2026-12-17 23:38",
-            "link": "https://finance.eastmoney.com/a/202612173958284997.html"
           }
         ]
       },
@@ -1260,22 +1260,22 @@
         "name": "中芯国际",
         "news": [
           {
+            "title": "早报丨特朗普炮轰美联储，对沃什表现感到失望；英伟达新商业模式曝光，美光追加360亿美元回购；晶存科技今日在港上市",
+            "source": "东方财富(国际)",
+            "time": "2026-12-18 08:04",
+            "link": "https://hk.eastmoney.com/a/202612183958552129.html"
+          },
+          {
+            "title": "28纳米起步：一家国产DPU公司的务实选择",
+            "source": "中国证券报",
+            "time": "2026-12-18 07:58",
+            "link": "https://finance.eastmoney.com/a/202612183958372917.html"
+          },
+          {
             "title": "南向资金今日成交活跃股名单（12月17日）",
             "source": "证券时报网",
             "time": "2026-12-17 22:18",
             "link": "https://finance.eastmoney.com/a/202612173958241441.html"
-          },
-          {
-            "title": "港股通（深）净卖出10.09亿港元",
-            "source": "证券时报网",
-            "time": "2026-12-17 22:18",
-            "link": "https://finance.eastmoney.com/a/202612173958240850.html"
-          },
-          {
-            "title": "晚间重大事件汇总",
-            "source": "第一财经",
-            "time": "2026-12-17 21:51",
-            "link": "https://finance.eastmoney.com/a/202612173958198582.html"
           }
         ]
       },
@@ -1284,22 +1284,22 @@
         "name": "小米集团",
         "news": [
           {
-            "title": "纳指飙涨4.1%，英伟达市值一夜增2.4万亿元；国际油价大涨4%；伊朗外长：不会屈服；食安办挂牌督办哈尔滨屠宰销售濒死猪肉丨每经早参",
+            "title": "乔治·阿玛尼去世一年多后 阿玛尼开始按照遗嘱进入新的股权安排",
             "source": "每日经济新闻",
-            "time": "2026-12-18 06:06",
-            "link": "https://forex.eastmoney.com/a/202612183958350822.html"
+            "time": "2026-12-18 08:48",
+            "link": "https://finance.eastmoney.com/a/202612183958301975.html"
           },
           {
-            "title": "科技早新闻丨邵永高铁全线最长隧道贯通；谷歌因擅自在儿童搜索服务中嵌入AI被罚",
-            "source": "科技日报",
-            "time": "2026-12-18 06:05",
-            "link": "https://finance.eastmoney.com/a/202612183958349528.html"
+            "title": "债市早参12月18日|银行金融债发行利率再创新低；全国多地拟适时研究出台支持房地产政策",
+            "source": "财联社",
+            "time": "2026-12-18 08:48",
+            "link": "https://forex.eastmoney.com/a/202612183958606520.html"
           },
           {
-            "title": "创新之钥开启共同发展之门",
-            "source": "经济日报",
-            "time": "2026-12-18 06:03",
-            "link": "https://finance.eastmoney.com/a/202612183958351746.html"
+            "title": "科技股回暖引领美股反弹：纳指涨超4%，英伟达狂飙近12%",
+            "source": "澎湃新闻",
+            "time": "2026-12-18 08:47",
+            "link": "https://finance.eastmoney.com/a/202612183958605575.html"
           }
         ]
       }
@@ -1310,22 +1310,22 @@
         "name": "三星电子",
         "news": [
           {
-            "title": "据悉三星将停止墨西哥烤箱生产 并重新评估当地新增投资",
+            "title": "财闻早知道丨美光科技营收暴增366%，日本央行今议息",
+            "source": "财闻",
+            "time": "2026-12-18 08:46",
+            "link": "https://forex.eastmoney.com/a/202612183958604424.html"
+          },
+          {
+            "title": "早报丨特朗普炮轰美联储，对沃什表现感到失望；英伟达新商业模式曝光，美光追加360亿美元回购；晶存科技今日在港上市",
+            "source": "东方财富(国际)",
+            "time": "2026-12-18 08:04",
+            "link": "https://hk.eastmoney.com/a/202612183958552129.html"
+          },
+          {
+            "title": "12月18日早间新闻精选",
             "source": "财联社",
-            "time": "2026-12-18 04:24",
-            "link": "https://finance.eastmoney.com/a/202612183958331785.html"
-          },
-          {
-            "title": "【中证快报】12月17日中证投资资讯",
-            "source": "中国证券报·中证金牛座",
-            "time": "2026-12-17 22:32",
-            "link": "https://finance.eastmoney.com/a/202612173958247464.html"
-          },
-          {
-            "title": "美股芯片巨头 盘后将有大消息",
-            "source": "中国证券报",
-            "time": "2026-12-17 21:47",
-            "link": "https://finance.eastmoney.com/a/202612173958191125.html"
+            "time": "2026-12-18 08:01",
+            "link": "https://finance.eastmoney.com/a/202612183958591479.html"
           }
         ]
       },
@@ -1334,22 +1334,22 @@
         "name": "SK海力士",
         "news": [
           {
-            "title": "纳斯达克100 ETF盘后跌0.5%，美光跌5%，闪迪跌3.5%",
-            "source": "每日经济新闻",
-            "time": "2026-12-18 05:40",
-            "link": "https://stock.eastmoney.com/a/202612183958343932.html"
-          },
-          {
-            "title": "三大指数均大幅收涨、费城半导体指数两日涨幅创2002年以来最大 英伟达大涨近12%",
+            "title": "韩国综指涨幅扩大至1%",
             "source": "东方财富Choice数据",
-            "time": "2026-12-18 05:00",
-            "link": "https://finance.eastmoney.com/a/202612173958243956.html"
+            "time": "2026-12-18 08:49",
+            "link": "https://finance.eastmoney.com/a/202612183958605396.html"
           },
           {
-            "title": "芯片股气势如虹，AMD涨8.91%",
-            "source": "第一财经",
-            "time": "2026-12-18 00:56",
-            "link": "https://finance.eastmoney.com/a/202612183958307768.html"
+            "title": "美股盘后速递：三大股指期货集体下跌，纳指期货跌0.87%，英伟达跌超2%；存储芯片、光通信股盘后大跌，美光跌超7%，Lumentum跌超3%",
+            "source": "中新经纬",
+            "time": "2026-12-18 08:47",
+            "link": "https://finance.eastmoney.com/a/202612183958606468.html"
+          },
+          {
+            "title": "财闻早知道丨美光科技营收暴增366%，日本央行今议息",
+            "source": "财闻",
+            "time": "2026-12-18 08:46",
+            "link": "https://forex.eastmoney.com/a/202612183958604424.html"
           }
         ]
       },
@@ -1358,22 +1358,22 @@
         "name": "韩美半导体",
         "news": [
           {
-            "title": "纳指飙涨4.1%，英伟达市值一夜增2.4万亿元；国际油价大涨4%；伊朗外长：不会屈服；食安办挂牌督办哈尔滨屠宰销售濒死猪肉丨每经早参",
-            "source": "每日经济新闻",
-            "time": "2026-12-18 06:06",
-            "link": "https://forex.eastmoney.com/a/202612183958350822.html"
+            "title": "【五大信披媒体精华摘要】12月18日",
+            "source": "新华财经",
+            "time": "2026-12-18 08:53",
+            "link": "https://finance.eastmoney.com/a/202612183958613625.html"
           },
           {
-            "title": "周五你需要知道的隔夜全球要闻：美股大涨 英伟达单日市值增加3520亿美元 美光科技将回购计划扩大360亿美元 特朗普重申美联储应该降息",
-            "source": "财联社",
-            "time": "2026-12-18 06:03",
-            "link": "https://forex.eastmoney.com/a/202612183958350048.html"
+            "title": "科技股回暖引领美股反弹：纳指涨超4%，英伟达狂飙近12%",
+            "source": "澎湃新闻",
+            "time": "2026-12-18 08:47",
+            "link": "https://finance.eastmoney.com/a/202612183958605575.html"
           },
           {
-            "title": "打造“国之重器” 聚力原始创新 ——深圳光明科学城加速迈向世界一流",
-            "source": "经济日报",
-            "time": "2026-12-18 06:03",
-            "link": "https://finance.eastmoney.com/a/202612183958349483.html"
+            "title": "财闻早知道丨美光科技营收暴增366%，日本央行今议息",
+            "source": "财闻",
+            "time": "2026-12-18 08:46",
+            "link": "https://forex.eastmoney.com/a/202612183958604424.html"
           }
         ]
       },
@@ -1408,22 +1408,22 @@
         "name": "中际旭创",
         "news": [
           {
-            "title": "股价狂飙877%！A股 又一只大牛股诞生！",
+            "title": "深圳老板转行光模块，干出130亿",
             "source": "21世纪经济报道",
-            "time": "2026-12-17 22:40",
-            "link": "https://finance.eastmoney.com/a/202612173958252938.html"
+            "time": "2026-12-18 08:32",
+            "link": "https://finance.eastmoney.com/a/202612183958551742.html"
           },
           {
-            "title": "回购、增持、注销：深市公司年末集体向市场传递信心",
-            "source": "证券时报网",
-            "time": "2026-12-17 22:33",
-            "link": "https://finance.eastmoney.com/a/202612173958247691.html"
+            "title": "交银施罗德5只基金份额年内跌超40% 均由芮晨一人管理",
+            "source": "南方都市报",
+            "time": "2026-12-18 08:30",
+            "link": "https://finance.eastmoney.com/a/202612173957980128.html"
           },
           {
-            "title": "【中证快报】12月17日中证投资资讯",
-            "source": "中国证券报·中证金牛座",
-            "time": "2026-12-17 22:32",
-            "link": "https://finance.eastmoney.com/a/202612173958247464.html"
+            "title": "早报丨特朗普炮轰美联储，对沃什表现感到失望；英伟达新商业模式曝光，美光追加360亿美元回购；晶存科技今日在港上市",
+            "source": "东方财富(国际)",
+            "time": "2026-12-18 08:04",
+            "link": "https://hk.eastmoney.com/a/202612183958552129.html"
           }
         ]
       },
@@ -1480,9 +1480,15 @@
         "name": "兆易创新",
         "news": [
           {
+            "title": "端侧AI再迎政策“东风” 机构看好智能终端开启新篇章(附股)",
+            "source": "东方财富研究中心",
+            "time": "2026-12-18 07:50",
+            "link": "https://finance.eastmoney.com/a/202612183958485661.html"
+          },
+          {
             "title": "存储上市公司纷纷进军算力领域",
             "source": "证券日报",
-            "time": "2026-12-18 01:12",
+            "time": "2026-12-18 07:46",
             "link": "https://finance.eastmoney.com/a/202612183958314915.html"
           },
           {
@@ -1490,12 +1496,6 @@
             "source": "证券时报网",
             "time": "2026-12-17 23:02",
             "link": "https://finance.eastmoney.com/a/202612173958274183.html"
-          },
-          {
-            "title": "股价狂飙877%！A股 又一只大牛股诞生！",
-            "source": "21世纪经济报道",
-            "time": "2026-12-17 22:40",
-            "link": "https://finance.eastmoney.com/a/202612173958252938.html"
           }
         ]
       },
@@ -1528,22 +1528,22 @@
         "name": "长鑫科技",
         "news": [
           {
-            "title": "12月18日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
-            "source": "东方财富研究中心",
-            "time": "2026-12-18 06:03",
-            "link": "https://finance.eastmoney.com/a/202612183958334819.html"
-          },
-          {
-            "title": "创新为何“甬”跃——宁波跑出新型工业化加速度一线观察",
-            "source": "经济参考报",
-            "time": "2026-12-18 03:30",
-            "link": "https://finance.eastmoney.com/a/202612183958321355.html"
-          },
-          {
             "title": "存储上市公司纷纷进军算力领域",
             "source": "证券日报",
-            "time": "2026-12-18 01:12",
+            "time": "2026-12-18 07:46",
             "link": "https://finance.eastmoney.com/a/202612183958314915.html"
+          },
+          {
+            "title": "中兴终端业务将市场化独立运作",
+            "source": "界面新闻",
+            "time": "2026-12-18 07:33",
+            "link": "https://finance.eastmoney.com/a/202612183958499944.html"
+          },
+          {
+            "title": "超级牛散接连扫货科技股",
+            "source": "上海证券报",
+            "time": "2026-12-18 07:17",
+            "link": "https://finance.eastmoney.com/a/202612183958358254.html"
           }
         ]
       },
@@ -1552,22 +1552,22 @@
         "name": "科大讯飞",
         "news": [
           {
+            "title": "太科幻，机器人自我“复制”，业绩高增长概念股出炉",
+            "source": "证券时报网",
+            "time": "2026-12-18 07:59",
+            "link": "https://finance.eastmoney.com/a/202612183958550678.html"
+          },
+          {
+            "title": "太科幻，机器人自我“复制”，明天见！（附股）",
+            "source": "数据宝",
+            "time": "2026-12-18 07:20",
+            "link": "https://finance.eastmoney.com/a/202612183958371432.html"
+          },
+          {
             "title": "中外企业家谈海南自贸港封关一年：对未来充满信心",
             "source": "中国新闻网",
             "time": "2026-12-17 21:58",
             "link": "https://finance.eastmoney.com/a/202612173958200252.html"
-          },
-          {
-            "title": "讯飞招采智能体平台3.0面市 AI应用向供应链全链路延伸",
-            "source": "中国经营报",
-            "time": "2026-12-17 21:51",
-            "link": "https://finance.eastmoney.com/a/202612173958193079.html"
-          },
-          {
-            "title": "从宁波舟山港出发，一辆新能源汽车如何“驶”向中东欧",
-            "source": "南方都市报",
-            "time": "2026-12-17 21:26",
-            "link": "https://finance.eastmoney.com/a/202612173958162064.html"
           }
         ]
       },
@@ -1576,22 +1576,22 @@
         "name": "寒武纪",
         "news": [
           {
-            "title": "纳指飙涨4.1%，英伟达市值一夜增2.4万亿元；国际油价大涨4%；伊朗外长：不会屈服；食安办挂牌督办哈尔滨屠宰销售濒死猪肉丨每经早参",
-            "source": "每日经济新闻",
-            "time": "2026-12-18 06:06",
-            "link": "https://forex.eastmoney.com/a/202612183958350822.html"
+            "title": "小K播早报|美股费城半导体指数近两日涨幅创2002年以来最大 美光Q1财季营收同比增366%但盘后跌逾7%",
+            "source": "财联社",
+            "time": "2026-12-18 08:31",
+            "link": "https://finance.eastmoney.com/a/202612183958600677.html"
           },
           {
-            "title": "欧洲央行 加息大消息；英伟达涨超8%；跨年夜火车票今日开抢；人民日报：对濒死猪肉事件必须一查到底丨每经晚参",
-            "source": "每日经济新闻",
-            "time": "2026-12-17 23:22",
-            "link": "https://finance.eastmoney.com/a/202612173958282352.html"
+            "title": "美股三大指数大涨，英伟达涨近12%；市场监管总局依法处罚快手4.17亿元｜21早新闻",
+            "source": "21世纪经济报道",
+            "time": "2026-12-18 07:18",
+            "link": "https://forex.eastmoney.com/a/202612183958367959.html"
           },
           {
-            "title": "纳指高开1.84% 英伟达涨超6%；食安办挂牌督办哈尔滨屠宰销售濒死猪肉；跨年夜火车票今日开抢；中兴通讯终端业务迎来大调整丨每经晚参",
+            "title": "霍尔木兹海峡油轮爆炸；爱泼斯坦案大消息；伊朗：不会屈服，只有当美国承认其失败时，战事才会结束；国际油价、美股大涨丨每经早参",
             "source": "每日经济新闻",
-            "time": "2026-12-17 22:42",
-            "link": "https://finance.eastmoney.com/a/202612173958253417.html"
+            "time": "2026-12-18 07:14",
+            "link": "https://forex.eastmoney.com/a/202612183958367324.html"
           }
         ]
       }
