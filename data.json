@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19 05:46:48",
-  "updated_iso": "2026-12-19T05:46:48+08:00",
+  "updated": "2026-12-19 08:49:18",
+  "updated_iso": "2026-12-19T08:49:18+08:00",
   "timezone": "Asia/Shanghai",
   "markets": [
     {
@@ -513,15 +513,11 @@
       "symbol": "CNY=X",
       "name": "美元/人民币",
       "pair": "USD/CNY",
-      "rate": 6.695,
-      "change": -0.016,
-      "change_pct": -0.24,
-      "date": "2026-12-18",
+      "rate": 6.7025,
+      "change": -0.0027,
+      "change_pct": -0.04,
+      "date": "2026-12-19",
       "history": [
-        [
-          "2026-11-06",
-          6.688
-        ],
         [
           "2026-11-09",
           6.676
@@ -640,7 +636,11 @@
         ],
         [
           "2026-12-18",
-          6.695
+          6.7052
+        ],
+        [
+          "2026-12-19",
+          6.7025
         ]
       ]
     },
@@ -648,9 +648,9 @@
       "symbol": "JPY=X",
       "name": "美元/日元",
       "pair": "USD/JPY",
-      "rate": 161.79,
-      "change": -0.351,
-      "change_pct": -0.22,
+      "rate": 161.5,
+      "change": -0.648,
+      "change_pct": -0.4,
       "date": "2026-12-18",
       "history": [
         [
@@ -775,7 +775,7 @@
         ],
         [
           "2026-12-18",
-          161.79
+          161.5
         ]
       ]
     },
@@ -783,15 +783,11 @@
       "symbol": "KRW=X",
       "name": "美元/韩元",
       "pair": "USD/KRW",
-      "rate": 1342.0,
-      "change": -11.2,
-      "change_pct": -0.83,
-      "date": "2026-12-18",
+      "rate": 1344.02,
+      "change": 5.22,
+      "change_pct": 0.39,
+      "date": "2026-12-19",
       "history": [
-        [
-          "2026-11-06",
-          1356.34
-        ],
         [
           "2026-11-09",
           1362.7
@@ -910,7 +906,11 @@
         ],
         [
           "2026-12-18",
-          1342.0
+          1338.8
+        ],
+        [
+          "2026-12-19",
+          1344.02
         ]
       ]
     }
@@ -922,22 +922,22 @@
         "name": "英伟达",
         "news": [
           {
-            "title": "美国总统特朗普表示 通过代表与英伟达CEO黄仁勋交谈",
-            "source": "财联社",
-            "time": "2026-12-19 05:40",
-            "link": "https://finance.eastmoney.com/a/202612193959495853.html"
+            "title": "利明光：寿险经营是一场跨越经济周期的长跑，必须保持战略定力和历史耐心",
+            "source": "北京商报",
+            "time": "2026-12-19 08:43",
+            "link": "https://insurance.eastmoney.com/a/202612193959695676.html"
           },
           {
-            "title": "美股收盘：三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
-            "source": "第一财经",
-            "time": "2026-12-19 05:24",
-            "link": "https://finance.eastmoney.com/a/202612193959494275.html"
+            "title": "柬埔寨拟于明年1月开审太子集团等重大电诈案件，涉数十亿美元资产，或被收归国有",
+            "source": "中国侨网",
+            "time": "2026-12-19 08:42",
+            "link": "https://finance.eastmoney.com/a/202612193959695488.html"
           },
           {
-            "title": "纳斯达克中国金龙指数收涨0.60%",
-            "source": "东方财富Choice数据",
-            "time": "2026-12-19 05:01",
-            "link": "https://finance.eastmoney.com/a/202612193959484570.html"
+            "title": "港股IPO冲刺新高：投行座次重排 中资机构领跑",
+            "source": "21世纪经济报道",
+            "time": "2026-12-19 08:42",
+            "link": "https://finance.eastmoney.com/a/202612183959142085.html"
           }
         ]
       },
@@ -948,20 +948,20 @@
           {
             "title": "美国AI泡沫真会破吗",
             "source": "经济日报",
-            "time": "2026-12-19 04:26",
+            "time": "2026-12-19 07:49",
             "link": "https://finance.eastmoney.com/a/202612193959479448.html"
           },
           {
-            "title": "费城半导体指数跌幅收窄至不足0.1%",
-            "source": "第一财经",
-            "time": "2026-12-19 01:12",
-            "link": "https://finance.eastmoney.com/a/202612193959462876.html"
+            "title": "股价暴涨12%创新高：Anthropic市值冲破2万亿美元 跻身全球第七大上市公司",
+            "source": "IT之家",
+            "time": "2026-12-19 07:28",
+            "link": "https://finance.eastmoney.com/a/202612193959517432.html"
           },
           {
-            "title": "美股芯片股重挫，美光跌近9%，闪迪跌超7%，SK海力士跌超5%，中概股直线拉升，小牛电动涨超7%",
-            "source": "21世纪经济报道",
-            "time": "2026-12-18 23:21",
-            "link": "https://finance.eastmoney.com/a/202612183959431827.html"
+            "title": "美股三连阳，Anthropic暴涨近13%，特斯拉涨4.6%，英伟达涨2.5%，美光跌超6%，黄金跌破3700美元",
+            "source": "第一财经",
+            "time": "2026-12-19 07:21",
+            "link": "https://finance.eastmoney.com/a/202612193959687850.html"
           }
         ]
       },
@@ -970,22 +970,22 @@
         "name": "美光科技",
         "news": [
           {
-            "title": "美股收盘：三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
+            "title": "美股盘后速递：三大股指期货集体涨超1%；存储概念股逆势下跌，闪迪、SK海力士下挫；科技七巨头多数上涨；油价上涨 ，金银下跌",
+            "source": "中新经纬",
+            "time": "2026-12-19 08:40",
+            "link": "https://finance.eastmoney.com/a/202612193959695336.html"
+          },
+          {
+            "title": "凌晨，科技股全线大涨！万亿AI巨头，连续飙升",
+            "source": "中国基金报",
+            "time": "2026-12-19 08:28",
+            "link": "https://forex.eastmoney.com/a/202612193959693662.html"
+          },
+          {
+            "title": "昨夜今晨重大事件汇总",
             "source": "第一财经",
-            "time": "2026-12-19 05:24",
-            "link": "https://finance.eastmoney.com/a/202612193959494275.html"
-          },
-          {
-            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
-            "source": "东方财富Choice数据",
-            "time": "2026-12-19 05:00",
-            "link": "https://finance.eastmoney.com/a/202612193959484035.html"
-          },
-          {
-            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
-            "source": "东方财富Choice数据",
-            "time": "2026-12-19 05:00",
-            "link": "https://finance.eastmoney.com/a/202612183959392114.html"
+            "time": "2026-12-19 08:22",
+            "link": "https://finance.eastmoney.com/a/202612193959693549.html"
           }
         ]
       },
@@ -994,22 +994,22 @@
         "name": "西部数据",
         "news": [
           {
-            "title": "美股收盘：三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
-            "source": "第一财经",
-            "time": "2026-12-19 05:24",
-            "link": "https://finance.eastmoney.com/a/202612193959494275.html"
+            "title": "美股盘后速递：三大股指期货集体涨超1%；存储概念股逆势下跌，闪迪、SK海力士下挫；科技七巨头多数上涨；油价上涨 ，金银下跌",
+            "source": "中新经纬",
+            "time": "2026-12-19 08:40",
+            "link": "https://finance.eastmoney.com/a/202612193959695336.html"
           },
           {
-            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
-            "source": "东方财富Choice数据",
-            "time": "2026-12-19 05:00",
-            "link": "https://finance.eastmoney.com/a/202612193959484035.html"
+            "title": "凌晨，科技股全线大涨！万亿AI巨头，连续飙升",
+            "source": "中国基金报",
+            "time": "2026-12-19 08:28",
+            "link": "https://forex.eastmoney.com/a/202612193959693662.html"
           },
           {
-            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
-            "source": "东方财富Choice数据",
-            "time": "2026-12-19 05:00",
-            "link": "https://finance.eastmoney.com/a/202612183959392114.html"
+            "title": "美股大型科技股深夜走强，Anthropic飙涨近13%",
+            "source": "21世纪经济报道",
+            "time": "2026-12-19 08:21",
+            "link": "https://finance.eastmoney.com/a/202612193959693177.html"
           }
         ]
       },
@@ -1018,22 +1018,22 @@
         "name": "闪迪",
         "news": [
           {
-            "title": "美股收盘：三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
-            "source": "第一财经",
-            "time": "2026-12-19 05:24",
-            "link": "https://finance.eastmoney.com/a/202612193959494275.html"
+            "title": "美股盘后速递：三大股指期货集体涨超1%；存储概念股逆势下跌，闪迪、SK海力士下挫；科技七巨头多数上涨；油价上涨 ，金银下跌",
+            "source": "中新经纬",
+            "time": "2026-12-19 08:40",
+            "link": "https://finance.eastmoney.com/a/202612193959695336.html"
           },
           {
-            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
-            "source": "东方财富Choice数据",
-            "time": "2026-12-19 05:00",
-            "link": "https://finance.eastmoney.com/a/202612193959484035.html"
+            "title": "凌晨，科技股全线大涨！万亿AI巨头，连续飙升",
+            "source": "中国基金报",
+            "time": "2026-12-19 08:28",
+            "link": "https://forex.eastmoney.com/a/202612193959693662.html"
           },
           {
-            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
-            "source": "东方财富Choice数据",
-            "time": "2026-12-19 05:00",
-            "link": "https://finance.eastmoney.com/a/202612183959392114.html"
+            "title": "美股大型科技股深夜走强，Anthropic飙涨近13%",
+            "source": "21世纪经济报道",
+            "time": "2026-12-19 08:21",
+            "link": "https://finance.eastmoney.com/a/202612193959693177.html"
           }
         ]
       },
@@ -1042,22 +1042,22 @@
         "name": "微软",
         "news": [
           {
-            "title": "美股收盘：三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
+            "title": "美股盘后速递：三大股指期货集体涨超1%；存储概念股逆势下跌，闪迪、SK海力士下挫；科技七巨头多数上涨；油价上涨 ，金银下跌",
+            "source": "中新经纬",
+            "time": "2026-12-19 08:40",
+            "link": "https://finance.eastmoney.com/a/202612193959695336.html"
+          },
+          {
+            "title": "凌晨，科技股全线大涨！万亿AI巨头，连续飙升",
+            "source": "中国基金报",
+            "time": "2026-12-19 08:28",
+            "link": "https://forex.eastmoney.com/a/202612193959693662.html"
+          },
+          {
+            "title": "昨夜今晨重大事件汇总",
             "source": "第一财经",
-            "time": "2026-12-19 05:24",
-            "link": "https://finance.eastmoney.com/a/202612193959494275.html"
-          },
-          {
-            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
-            "source": "东方财富Choice数据",
-            "time": "2026-12-19 05:00",
-            "link": "https://finance.eastmoney.com/a/202612193959484035.html"
-          },
-          {
-            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
-            "source": "东方财富Choice数据",
-            "time": "2026-12-19 05:00",
-            "link": "https://finance.eastmoney.com/a/202612183959392114.html"
+            "time": "2026-12-19 08:22",
+            "link": "https://finance.eastmoney.com/a/202612193959693549.html"
           }
         ]
       },
@@ -1066,22 +1066,22 @@
         "name": "谷歌",
         "news": [
           {
-            "title": "美股收盘：三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
-            "source": "第一财经",
-            "time": "2026-12-19 05:24",
-            "link": "https://finance.eastmoney.com/a/202612193959494275.html"
+            "title": "美股盘后速递：三大股指期货集体涨超1%；存储概念股逆势下跌，闪迪、SK海力士下挫；科技七巨头多数上涨；油价上涨 ，金银下跌",
+            "source": "中新经纬",
+            "time": "2026-12-19 08:40",
+            "link": "https://finance.eastmoney.com/a/202612193959695336.html"
           },
           {
-            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
-            "source": "东方财富Choice数据",
-            "time": "2026-12-19 05:00",
-            "link": "https://finance.eastmoney.com/a/202612193959484035.html"
+            "title": "凌晨，科技股全线大涨！万亿AI巨头，连续飙升",
+            "source": "中国基金报",
+            "time": "2026-12-19 08:28",
+            "link": "https://forex.eastmoney.com/a/202612193959693662.html"
           },
           {
-            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
-            "source": "东方财富Choice数据",
-            "time": "2026-12-19 05:00",
-            "link": "https://finance.eastmoney.com/a/202612183959392114.html"
+            "title": "魔芯科技拿下100亿估值",
+            "source": "21世纪经济报道",
+            "time": "2026-12-19 08:28",
+            "link": "https://finance.eastmoney.com/a/202612193959514385.html"
           }
         ]
       },
@@ -1090,22 +1090,22 @@
         "name": "Meta",
         "news": [
           {
-            "title": "美股科技七巨头全线上涨",
-            "source": "第一财经",
-            "time": "2026-12-19 01:12",
-            "link": "https://finance.eastmoney.com/a/202612193959462922.html"
+            "title": "美股盘后速递：三大股指期货集体涨超1%；存储概念股逆势下跌，闪迪、SK海力士下挫；科技七巨头多数上涨；油价上涨 ，金银下跌",
+            "source": "中新经纬",
+            "time": "2026-12-19 08:40",
+            "link": "https://finance.eastmoney.com/a/202612193959695336.html"
           },
           {
-            "title": "19.1亿欧元！欧盟对中国企业开出天价罚单 TikTok回应：可行方案被无视，将提起上诉",
-            "source": "科技日报",
-            "time": "2026-12-18 23:23",
-            "link": "https://finance.eastmoney.com/a/202612183959434377.html"
+            "title": "凌晨，科技股全线大涨！万亿AI巨头，连续飙升",
+            "source": "中国基金报",
+            "time": "2026-12-19 08:28",
+            "link": "https://forex.eastmoney.com/a/202612193959693662.html"
           },
           {
-            "title": "美股芯片股重挫，美光跌近9%，闪迪跌超7%，SK海力士跌超5%，中概股直线拉升，小牛电动涨超7%",
-            "source": "21世纪经济报道",
-            "time": "2026-12-18 23:21",
-            "link": "https://finance.eastmoney.com/a/202612183959431827.html"
+            "title": "清晨，美股全线拉升！美伊局势，传来大消息",
+            "source": "证券时报",
+            "time": "2026-12-19 08:01",
+            "link": "https://finance.eastmoney.com/a/202612193959688652.html"
           }
         ]
       },
@@ -1114,22 +1114,22 @@
         "name": "Coherent",
         "news": [
           {
+            "title": "美股三大指数均涨超1％，AI巨头创新高，存储芯片股重挫",
+            "source": "大河财立方",
+            "time": "2026-12-19 07:17",
+            "link": "https://finance.eastmoney.com/a/202612193959689135.html"
+          },
+          {
+            "title": "美股收盘：三大指数均涨超1% Anthropic劲升近13%市值首破2万亿",
+            "source": "财联社",
+            "time": "2026-12-19 06:41",
+            "link": "https://finance.eastmoney.com/a/202612193959510090.html"
+          },
+          {
             "title": "美股开盘｜道指涨0.38% 光通信概念股普跌",
             "source": "第一财经",
             "time": "2026-12-18 22:34",
             "link": "https://stock.eastmoney.com/a/202612183959401513.html"
-          },
-          {
-            "title": "美股开盘：美股三大指数涨跌不一",
-            "source": "财闻",
-            "time": "2026-12-18 22:34",
-            "link": "https://finance.eastmoney.com/a/202612183959398713.html"
-          },
-          {
-            "title": "美股前瞻：三大股指期货涨跌不一 美光绩后下挫 史上最大“三巫日”今晚来袭",
-            "source": "东方财富(国际)",
-            "time": "2026-12-18 20:25",
-            "link": "https://stock.eastmoney.com/a/202612183959269696.html"
           }
         ]
       },
@@ -1138,22 +1138,22 @@
         "name": "Lumentum",
         "news": [
           {
+            "title": "美股三大指数均涨超1％，AI巨头创新高，存储芯片股重挫",
+            "source": "大河财立方",
+            "time": "2026-12-19 07:17",
+            "link": "https://finance.eastmoney.com/a/202612193959689135.html"
+          },
+          {
+            "title": "美股收盘：三大指数均涨超1% Anthropic劲升近13%市值首破2万亿",
+            "source": "财联社",
+            "time": "2026-12-19 06:41",
+            "link": "https://finance.eastmoney.com/a/202612193959510090.html"
+          },
+          {
             "title": "美股芯片股重挫，美光跌近9%，闪迪跌超7%，SK海力士跌超5%，中概股直线拉升，小牛电动涨超7%",
             "source": "21世纪经济报道",
             "time": "2026-12-18 23:21",
             "link": "https://finance.eastmoney.com/a/202612183959431827.html"
-          },
-          {
-            "title": "美股光通信板块盘初走弱",
-            "source": "第一财经",
-            "time": "2026-12-18 22:34",
-            "link": "https://stock.eastmoney.com/a/202612183959401335.html"
-          },
-          {
-            "title": "美股光通信板块盘初走弱，康宁跌超2%",
-            "source": "每日经济新闻",
-            "time": "2026-12-18 22:32",
-            "link": "https://finance.eastmoney.com/a/202612183959399571.html"
           }
         ]
       }
@@ -1284,22 +1284,22 @@
         "name": "小米集团",
         "news": [
           {
-            "title": "纳斯达克中国金龙指数收涨0.60%",
-            "source": "东方财富Choice数据",
-            "time": "2026-12-19 05:01",
-            "link": "https://finance.eastmoney.com/a/202612193959484570.html"
+            "title": "利明光：寿险经营是一场跨越经济周期的长跑，必须保持战略定力和历史耐心",
+            "source": "北京商报",
+            "time": "2026-12-19 08:43",
+            "link": "https://insurance.eastmoney.com/a/202612193959695676.html"
           },
           {
-            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
-            "source": "东方财富Choice数据",
-            "time": "2026-12-19 05:00",
-            "link": "https://finance.eastmoney.com/a/202612183959392114.html"
+            "title": "柬埔寨拟于明年1月开审太子集团等重大电诈案件，涉数十亿美元资产，或被收归国有",
+            "source": "中国侨网",
+            "time": "2026-12-19 08:42",
+            "link": "https://finance.eastmoney.com/a/202612193959695488.html"
           },
           {
-            "title": "全球债务刷新纪录带来多重风险",
-            "source": "经济日报",
-            "time": "2026-12-19 04:26",
-            "link": "https://bond.eastmoney.com/a/202612193959479133.html"
+            "title": "百亿药企，突发公告！先声药业64岁董事长正配合调查，年薪超800万元，其妻子暂代履职",
+            "source": "华夏时报",
+            "time": "2026-12-19 08:42",
+            "link": "https://finance.eastmoney.com/a/202612193959695776.html"
           }
         ]
       }
@@ -1309,6 +1309,12 @@
         "symbol": "005930.KS",
         "name": "三星电子",
         "news": [
+          {
+            "title": "周六你需要知道的隔夜全球要闻：美国众议院民主党领袖公布新一届国会议程 CBO预计美联储2027年继续加息 欧美股市全线上涨 Anthropic总市值突破2万亿美元",
+            "source": "财联社",
+            "time": "2026-12-19 06:10",
+            "link": "https://forex.eastmoney.com/a/202612193959504648.html"
+          },
           {
             "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
             "source": "东方财富Choice数据",
@@ -1320,12 +1326,6 @@
             "source": "证券时报网",
             "time": "2026-12-18 23:12",
             "link": "https://bond.eastmoney.com/a/202612183959425882.html"
-          },
-          {
-            "title": "昔日A股“股王”，重要公告",
-            "source": "中国证券报",
-            "time": "2026-12-18 21:30",
-            "link": "https://finance.eastmoney.com/a/202612183959304895.html"
           }
         ]
       },
@@ -1334,22 +1334,22 @@
         "name": "SK海力士",
         "news": [
           {
-            "title": "美股收盘：三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
-            "source": "第一财经",
-            "time": "2026-12-19 05:24",
-            "link": "https://finance.eastmoney.com/a/202612193959494275.html"
+            "title": "美股盘后速递：三大股指期货集体涨超1%；存储概念股逆势下跌，闪迪、SK海力士下挫；科技七巨头多数上涨；油价上涨 ，金银下跌",
+            "source": "中新经纬",
+            "time": "2026-12-19 08:40",
+            "link": "https://finance.eastmoney.com/a/202612193959695336.html"
           },
           {
-            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
-            "source": "东方财富Choice数据",
-            "time": "2026-12-19 05:00",
-            "link": "https://finance.eastmoney.com/a/202612193959484035.html"
+            "title": "凌晨，科技股全线大涨！万亿AI巨头，连续飙升",
+            "source": "中国基金报",
+            "time": "2026-12-19 08:28",
+            "link": "https://forex.eastmoney.com/a/202612193959693662.html"
           },
           {
-            "title": "美股三大指数集体收涨、纳指涨近2% Anthropic总市值突破2万亿美元",
-            "source": "东方财富Choice数据",
-            "time": "2026-12-19 05:00",
-            "link": "https://finance.eastmoney.com/a/202612183959392114.html"
+            "title": "美股大型科技股深夜走强，Anthropic飙涨近13%",
+            "source": "21世纪经济报道",
+            "time": "2026-12-19 08:21",
+            "link": "https://finance.eastmoney.com/a/202612193959693177.html"
           }
         ]
       },
@@ -1358,22 +1358,22 @@
         "name": "韩美半导体",
         "news": [
           {
-            "title": "经合组织最新报告显示—— 世界经济韧性超预期但缓冲减弱",
-            "source": "经济日报",
-            "time": "2026-12-19 04:26",
-            "link": "https://finance.eastmoney.com/a/202612193959480677.html"
+            "title": "860亿半导体硅片龙头，大消息！",
+            "source": "中国证券报",
+            "time": "2026-12-19 08:39",
+            "link": "https://finance.eastmoney.com/a/202612193959695215.html"
           },
           {
-            "title": "西方语境陷阱困不住“中国制造”",
-            "source": "经济日报",
-            "time": "2026-12-19 04:26",
-            "link": "https://finance.eastmoney.com/a/202612193959480393.html"
+            "title": "A股IPO项目“年关”加速撤回",
+            "source": "21世纪经济报道",
+            "time": "2026-12-19 08:34",
+            "link": "https://finance.eastmoney.com/a/202612193959513883.html"
           },
           {
-            "title": "美国AI泡沫真会破吗",
-            "source": "经济日报",
-            "time": "2026-12-19 04:26",
-            "link": "https://finance.eastmoney.com/a/202612193959479448.html"
+            "title": "凌晨，科技股全线大涨！万亿AI巨头，连续飙升",
+            "source": "中国基金报",
+            "time": "2026-12-19 08:28",
+            "link": "https://forex.eastmoney.com/a/202612193959693662.html"
           }
         ]
       },
@@ -1408,22 +1408,22 @@
         "name": "中际旭创",
         "news": [
           {
-            "title": "富时罗素指数系列2026年四季度调整落地",
-            "source": "证券日报",
-            "time": "2026-12-19 01:10",
-            "link": "https://finance.eastmoney.com/a/202612193959464880.html"
+            "title": "港股IPO冲刺新高：投行座次重排 中资机构领跑",
+            "source": "21世纪经济报道",
+            "time": "2026-12-19 08:42",
+            "link": "https://finance.eastmoney.com/a/202612183959142085.html"
           },
           {
-            "title": "科技震荡，消费接棒！多只消费基金下半年以来收益超20%",
+            "title": "新华财经早报：12月19日",
+            "source": "新华财经",
+            "time": "2026-12-19 08:36",
+            "link": "https://forex.eastmoney.com/a/202612193959693933.html"
+          },
+          {
+            "title": "科技震荡 消费接棒！多只消费基金下半年以来收益超20%",
             "source": "新京报",
-            "time": "2026-12-18 22:50",
+            "time": "2026-12-19 07:59",
             "link": "https://finance.eastmoney.com/a/202612183959412274.html"
-          },
-          {
-            "title": "美股纳指小幅低开，美光科技大跌7%；证监会举行座谈会，吴清发声；中昊芯英、天普股份等被罚没3.9亿元；微信回应安卓版本可被攻破丨每经晚参",
-            "source": "每日经济新闻",
-            "time": "2026-12-18 22:40",
-            "link": "https://finance.eastmoney.com/a/202612183959412445.html"
           }
         ]
       },
@@ -1438,16 +1438,16 @@
             "link": "https://finance.eastmoney.com/a/202612183959364541.html"
           },
           {
-            "title": "主力资金|牛股，获资金大幅回流！",
-            "source": "证券时报网",
-            "time": "2026-12-18 19:27",
-            "link": "https://finance.eastmoney.com/a/202612183959208046.html"
-          },
-          {
             "title": "301319，收监管函！6股获主力大幅买入",
             "source": "证券时报网",
             "time": "2026-12-18 19:27",
             "link": "https://finance.eastmoney.com/a/202612183959208392.html"
+          },
+          {
+            "title": "主力资金|牛股，获资金大幅回流！",
+            "source": "证券时报网",
+            "time": "2026-12-18 19:27",
+            "link": "https://finance.eastmoney.com/a/202612183959208046.html"
           }
         ]
       },
@@ -1462,16 +1462,16 @@
             "link": "https://finance.eastmoney.com/a/202612193959464880.html"
           },
           {
-            "title": "主力资金|牛股，获资金大幅回流！",
-            "source": "证券时报网",
-            "time": "2026-12-18 19:27",
-            "link": "https://finance.eastmoney.com/a/202612183959208046.html"
-          },
-          {
             "title": "301319，收监管函！6股获主力大幅买入",
             "source": "证券时报网",
             "time": "2026-12-18 19:27",
             "link": "https://finance.eastmoney.com/a/202612183959208392.html"
+          },
+          {
+            "title": "主力资金|牛股，获资金大幅回流！",
+            "source": "证券时报网",
+            "time": "2026-12-18 19:27",
+            "link": "https://finance.eastmoney.com/a/202612183959208046.html"
           }
         ]
       },
@@ -1528,6 +1528,12 @@
         "name": "长鑫科技",
         "news": [
           {
+            "title": "860亿半导体硅片龙头，大消息！",
+            "source": "中国证券报",
+            "time": "2026-12-19 08:39",
+            "link": "https://finance.eastmoney.com/a/202612193959695215.html"
+          },
+          {
             "title": "富时罗素指数系列2026年四季度调整落地",
             "source": "证券日报",
             "time": "2026-12-19 01:10",
@@ -1538,12 +1544,6 @@
             "source": "财联社",
             "time": "2026-12-18 23:37",
             "link": "https://finance.eastmoney.com/a/202612183959444154.html"
-          },
-          {
-            "title": "长鑫科技，“看上”联讯仪器子公司",
-            "source": "中国基金报",
-            "time": "2026-12-18 23:04",
-            "link": "https://finance.eastmoney.com/a/202612183959419558.html"
           }
         ]
       },
@@ -1554,7 +1554,7 @@
           {
             "title": "大模型招标项目金额屡创新高 AI超节点集采项目加速落地",
             "source": "经济参考报",
-            "time": "2026-12-18 23:07",
+            "time": "2026-12-19 07:41",
             "link": "https://finance.eastmoney.com/a/202612183959421590.html"
           },
           {
