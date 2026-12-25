@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-26 03:11:08",
-  "updated_iso": "2026-12-26T03:11:08+08:00",
+  "updated": "2026-12-26 07:27:40",
+  "updated_iso": "2026-12-26T07:27:40+08:00",
   "timezone": "Asia/Shanghai",
   "markets": [
     {
       "key": "us",
       "name": "美股",
       "data_date": "2026-12-24",
-      "expected_date": "2026-12-24",
-      "stale": false,
+      "expected_date": "2026-12-25",
+      "stale": true,
       "items": [
         {
           "symbol": "^GSPC",
@@ -39,12 +39,7 @@
           "name": "道琼斯",
           "type": "index",
           "category": "",
-          "available": true,
-          "close": 50539.15,
-          "change": 432.69,
-          "change_pct": 0.86,
-          "date": "2026-12-24",
-          "source": "yfinance"
+          "available": false
         },
         {
           "symbol": "NVDA",
@@ -783,9 +778,9 @@
       "symbol": "KRW=X",
       "name": "美元/韩元",
       "pair": "USD/KRW",
-      "rate": 1339.17,
-      "change": 2.92,
-      "change_pct": 0.22,
+      "rate": 1332.78,
+      "change": -3.47,
+      "change_pct": -0.26,
       "date": "2026-12-25",
       "history": [
         [
@@ -910,7 +905,7 @@
         ],
         [
           "2026-12-25",
-          1339.17
+          1332.78
         ]
       ]
     }
@@ -922,22 +917,22 @@
         "name": "英伟达",
         "news": [
           {
-            "title": "从“争规模”到“重回报”——2026公募基金行业“破局之年”",
-            "source": "上海证券报",
-            "time": "2026-12-26 02:51",
-            "link": "https://finance.eastmoney.com/a/202612263964702384.html"
+            "title": "从展台演示走向实景作业 机器人产业商业化进程提速",
+            "source": "证券日报",
+            "time": "2026-12-26 07:21",
+            "link": "https://finance.eastmoney.com/a/202612263964698973.html"
           },
           {
-            "title": "从“卖产品”到“建生态” 银行财富管理战略升维",
-            "source": "上海证券报",
-            "time": "2026-12-26 02:51",
-            "link": "https://bank.eastmoney.com/a/202612263964701160.html"
+            "title": "从业者谈2026：享受具身赛道“推背感”",
+            "source": "中国证券报",
+            "time": "2026-12-26 07:20",
+            "link": "https://finance.eastmoney.com/a/202612263964719795.html"
           },
           {
-            "title": "从“争规模”到“重回报”——2026公募基金行业“破局之年”",
-            "source": "上海证券报",
-            "time": "2026-12-26 02:50",
-            "link": "https://stock.eastmoney.com/a/202612263964702839.html"
+            "title": "深圳人形机器人加速跑",
+            "source": "中国证券报",
+            "time": "2026-12-26 07:20",
+            "link": "https://finance.eastmoney.com/a/202612263964719624.html"
           }
         ]
       },
@@ -1042,22 +1037,22 @@
         "name": "微软",
         "news": [
           {
+            "title": "普京签署总统令征兵28.6万人；证监会与央行、国资委等交流；宽基指数ETF净流入突破万亿元；麦当劳中国回应河南餐厅暂停营业丨每经早参",
+            "source": "每日经济新闻",
+            "time": "2026-12-26 06:57",
+            "link": "https://finance.eastmoney.com/a/202612263964716642.html"
+          },
+          {
+            "title": "AI办公的效率悖论：干活越来越快 下班却未必更早",
+            "source": "财联社",
+            "time": "2026-12-26 03:51",
+            "link": "https://finance.eastmoney.com/a/202612263964705435.html"
+          },
+          {
             "title": "AI炒股，真能“稳赚不赔”吗？",
             "source": "经济参考报",
             "time": "2026-12-25 22:42",
             "link": "https://finance.eastmoney.com/a/202612253964661038.html"
-          },
-          {
-            "title": "伊朗再向美国AI产业发出警告：若恢复空袭 数千亿美元投资恐化为灰烬",
-            "source": "财联社",
-            "time": "2026-12-25 22:24",
-            "link": "https://finance.eastmoney.com/a/202612253964652052.html"
-          },
-          {
-            "title": "天弘基金王震霆：2027年锚定三大路标，均衡配置应对市场波动",
-            "source": "中国证券报",
-            "time": "2026-12-25 22:16",
-            "link": "https://bond.eastmoney.com/a/202612253964657273.html"
           }
         ]
       },
@@ -1066,22 +1061,22 @@
         "name": "谷歌",
         "news": [
           {
-            "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
+            "title": "普京签署总统令征兵28.6万人 伊朗称一天内数艘油轮在霍尔木兹海峡触雷起火 | 环球市场",
             "source": "财联社",
-            "time": "2026-12-26 02:47",
-            "link": "https://finance.eastmoney.com/a/202612263964701014.html"
+            "time": "2026-12-26 06:51",
+            "link": "https://finance.eastmoney.com/a/202612263964716171.html"
           },
           {
-            "title": "伊朗再向美国AI产业发出警告：若恢复空袭 数千亿美元投资恐化为灰烬",
-            "source": "财联社",
-            "time": "2026-12-25 22:24",
-            "link": "https://finance.eastmoney.com/a/202612253964652052.html"
+            "title": "手机无卡化通信渐行渐近",
+            "source": "经济日报",
+            "time": "2026-12-26 06:13",
+            "link": "https://finance.eastmoney.com/a/202612263964712641.html"
           },
           {
-            "title": "软件股或连续两年跑输大盘 瑞穗看好明年逆转",
+            "title": "培育钻降价带动美国消费者钻戒越买越大 大钻光环褪去后天然小钻石将重获青睐？",
             "source": "财联社",
-            "time": "2026-12-25 21:11",
-            "link": "https://finance.eastmoney.com/a/202612253964596629.html"
+            "time": "2026-12-26 04:41",
+            "link": "https://finance.eastmoney.com/a/202612263964707354.html"
           }
         ]
       },
@@ -1090,22 +1085,22 @@
         "name": "Meta",
         "news": [
           {
+            "title": "普京签署总统令征兵28.6万人 伊朗称一天内数艘油轮在霍尔木兹海峡触雷起火 | 环球市场",
+            "source": "财联社",
+            "time": "2026-12-26 06:51",
+            "link": "https://finance.eastmoney.com/a/202612263964716171.html"
+          },
+          {
+            "title": "Meta每年向一家未具名媒体支付1559万美元新闻授权费",
+            "source": "财联社",
+            "time": "2026-12-26 04:34",
+            "link": "https://finance.eastmoney.com/a/202612263964707248.html"
+          },
+          {
             "title": "Meta新闻授权合同曝光 仅一家媒体的年费就超1亿元",
             "source": "财联社",
             "time": "2026-12-26 02:06",
             "link": "https://finance.eastmoney.com/a/202612263964699397.html"
-          },
-          {
-            "title": "中国AI公司宣布：拒绝向美国Anthropic及其关联方授权！",
-            "source": "每日经济新闻",
-            "time": "2026-12-25 23:37",
-            "link": "https://finance.eastmoney.com/a/202612253964683730.html"
-          },
-          {
-            "title": "美国AI巨头Anthropic，从东亚搜罗超850吨实体书扫描投喂AI后“焚书”，还大量销毁绝版书！Meta已破坏性扫描2000万册图书",
-            "source": "每日经济新闻",
-            "time": "2026-12-25 22:55",
-            "link": "https://finance.eastmoney.com/a/202612253964668054.html"
           }
         ]
       },
@@ -1190,20 +1185,20 @@
           {
             "title": "港股IPO迎A+H大年 储备梯队持续扩容",
             "source": "证券时报",
-            "time": "2026-12-26 01:07",
+            "time": "2026-12-26 07:18",
             "link": "https://finance.eastmoney.com/a/202612263964695281.html"
+          },
+          {
+            "title": "苏州黑马卖除螨仪 冲刺60亿元",
+            "source": "21世纪经济报道",
+            "time": "2026-12-26 07:00",
+            "link": "https://finance.eastmoney.com/a/202612263964718737.html"
           },
           {
             "title": "AI手机的2026：智能体撞上生态墙",
             "source": "财闻",
             "time": "2026-12-26 00:49",
             "link": "https://finance.eastmoney.com/a/202612263964694064.html"
-          },
-          {
-            "title": "一把剪刀、一座铁塔、一个礼品盒、一根羊绒纱线：普通人靠AI出海这一年",
-            "source": "财闻",
-            "time": "2026-12-26 00:41",
-            "link": "https://finance.eastmoney.com/a/202612263964693837.html"
           }
         ]
       },
@@ -1236,6 +1231,12 @@
         "name": "MiniMax",
         "news": [
           {
+            "title": "从业者谈2026：享受具身赛道“推背感”",
+            "source": "中国证券报",
+            "time": "2026-12-26 07:20",
+            "link": "https://finance.eastmoney.com/a/202612263964719795.html"
+          },
+          {
             "title": "一周聚焦：长三角持续推进“人工智能+”创新实践走深向实",
             "source": "新华财经",
             "time": "2026-12-25 20:47",
@@ -1246,12 +1247,6 @@
             "source": "时代财经",
             "time": "2026-12-25 20:03",
             "link": "https://finance.eastmoney.com/a/202612253964543774.html"
-          },
-          {
-            "title": "南向资金追踪｜本周净卖出超13亿港元 大幅抛售中芯国际加仓建行及MINIMAX",
-            "source": "财联社",
-            "time": "2026-12-25 18:06",
-            "link": "https://finance.eastmoney.com/a/202612253964423316.html"
           }
         ]
       },
@@ -1284,22 +1279,22 @@
         "name": "小米集团",
         "news": [
           {
-            "title": "从“能演示”到“能上岗” 北京人形生态大会里的“经营验证”考题",
-            "source": "中国经营网",
-            "time": "2026-12-26 02:52",
-            "link": "https://finance.eastmoney.com/a/202612263964703357.html"
+            "title": "从展台演示走向实景作业 机器人产业商业化进程提速",
+            "source": "证券日报",
+            "time": "2026-12-26 07:21",
+            "link": "https://finance.eastmoney.com/a/202612263964698973.html"
           },
           {
-            "title": "攻克工艺放大难题 生物基材料PEF迎来产业化窗口期",
-            "source": "上海证券报",
-            "time": "2026-12-26 02:50",
-            "link": "https://finance.eastmoney.com/a/202612263964702566.html"
+            "title": "重大变数！万亿赛道 突传大消息",
+            "source": "券商中国",
+            "time": "2026-12-26 07:20",
+            "link": "https://finance.eastmoney.com/a/202612263964720879.html"
           },
           {
-            "title": "创投2026：长线资金入场 未来产业吸金",
-            "source": "上海证券报",
-            "time": "2026-12-26 02:50",
-            "link": "https://finance.eastmoney.com/a/202612263964701240.html"
+            "title": "港股IPO迎A+H大年 储备梯队持续扩容",
+            "source": "证券时报",
+            "time": "2026-12-26 07:18",
+            "link": "https://finance.eastmoney.com/a/202612263964695281.html"
           }
         ]
       }
@@ -1358,22 +1353,22 @@
         "name": "韩美半导体",
         "news": [
           {
-            "title": "创投2026：长线资金入场 未来产业吸金",
-            "source": "上海证券报",
-            "time": "2026-12-26 02:50",
-            "link": "https://finance.eastmoney.com/a/202612263964701240.html"
+            "title": "制度破局激活力 产业协同锻脊梁",
+            "source": "中国证券报",
+            "time": "2026-12-26 07:20",
+            "link": "https://finance.eastmoney.com/a/202612263964720043.html"
           },
           {
-            "title": "逾3400亿元资本扎根齐鲁 山东私募基金“投早投小投长期投硬科技”成常态",
-            "source": "上海证券报",
-            "time": "2026-12-26 02:50",
-            "link": "https://finance.eastmoney.com/a/202612263964701631.html"
+            "title": "港股IPO迎A+H大年 储备梯队持续扩容",
+            "source": "证券时报",
+            "time": "2026-12-26 07:18",
+            "link": "https://finance.eastmoney.com/a/202612263964695281.html"
           },
           {
-            "title": "唯特偶收到警示函 大股东及高管或“掐点”套现",
-            "source": "上海证券报",
-            "time": "2026-12-26 02:50",
-            "link": "https://finance.eastmoney.com/a/202612263964700819.html"
+            "title": "证监会与央行、国资委等交流；宽基指数ETF净流入突破万亿元｜21早新闻",
+            "source": "21世纪经济报道",
+            "time": "2026-12-26 07:16",
+            "link": "https://forex.eastmoney.com/a/202612263964719166.html"
           }
         ]
       },
@@ -1408,6 +1403,12 @@
         "name": "中际旭创",
         "news": [
           {
+            "title": "港股IPO迎A+H大年 储备梯队持续扩容",
+            "source": "证券时报",
+            "time": "2026-12-26 07:18",
+            "link": "https://finance.eastmoney.com/a/202612263964695281.html"
+          },
+          {
             "title": "券商出海2026：资本为帆，专业为舵",
             "source": "上海证券报",
             "time": "2026-12-26 02:51",
@@ -1418,12 +1419,6 @@
             "source": "证券时报",
             "time": "2026-12-26 01:13",
             "link": "https://finance.eastmoney.com/a/202612263964695040.html"
-          },
-          {
-            "title": "港股IPO迎A+H大年 储备梯队持续扩容",
-            "source": "证券时报",
-            "time": "2026-12-26 01:07",
-            "link": "https://finance.eastmoney.com/a/202612263964695281.html"
           }
         ]
       },
@@ -1528,22 +1523,22 @@
         "name": "长鑫科技",
         "news": [
           {
+            "title": "2027科技金融的三道必答题",
+            "source": "21世纪经济报道",
+            "time": "2026-12-26 07:00",
+            "link": "https://finance.eastmoney.com/a/202612263964718296.html"
+          },
+          {
+            "title": "【早报】证监会等多部门发声！加力发挥“国家队”稳市作用；央行：完善资本市场稳市机制，提供充足流动性保障",
+            "source": "财联社",
+            "time": "2026-12-26 06:59",
+            "link": "https://finance.eastmoney.com/a/202612263964716453.html"
+          },
+          {
             "title": "创投2026：长线资金入场 未来产业吸金",
             "source": "上海证券报",
             "time": "2026-12-26 02:50",
             "link": "https://finance.eastmoney.com/a/202612263964701240.html"
-          },
-          {
-            "title": "12月25日晚间重要公告集锦",
-            "source": "上海证券报·中国证券网",
-            "time": "2026-12-25 23:55",
-            "link": "https://finance.eastmoney.com/a/202612253964687652.html"
-          },
-          {
-            "title": "增厚组合收益 公募加码布局一二级市场",
-            "source": "经济参考报",
-            "time": "2026-12-25 22:43",
-            "link": "https://finance.eastmoney.com/a/202612253964661315.html"
           }
         ]
       },
