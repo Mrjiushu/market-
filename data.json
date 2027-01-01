@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01 09:59:48",
-  "updated_iso": "2027-01-01T09:59:48+08:00",
+  "updated": "2027-01-01 13:54:13",
+  "updated_iso": "2027-01-01T13:54:13+08:00",
   "timezone": "Asia/Shanghai",
   "markets": [
     {
@@ -513,15 +513,11 @@
       "symbol": "CNY=X",
       "name": "美元/人民币",
       "pair": "USD/CNY",
-      "rate": 6.7052,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "date": "2026-12-31",
+      "rate": 6.665,
+      "change": -0.0402,
+      "change_pct": -0.6,
+      "date": "2027-01-01",
       "history": [
-        [
-          "2026-11-18",
-          6.6659
-        ],
         [
           "2026-11-19",
           6.6676
@@ -641,6 +637,10 @@
         [
           "2026-12-31",
           6.7052
+        ],
+        [
+          "2027-01-01",
+          6.665
         ]
       ]
     },
@@ -648,15 +648,11 @@
       "symbol": "JPY=X",
       "name": "美元/日元",
       "pair": "USD/JPY",
-      "rate": 162.43,
-      "change": -0.309,
-      "change_pct": -0.19,
-      "date": "2026-12-31",
+      "rate": 162.55,
+      "change": 0.123,
+      "change_pct": 0.08,
+      "date": "2027-01-01",
       "history": [
-        [
-          "2026-11-18",
-          159.5
-        ],
         [
           "2026-11-19",
           159.38
@@ -776,6 +772,10 @@
         [
           "2026-12-31",
           162.43
+        ],
+        [
+          "2027-01-01",
+          162.55
         ]
       ]
     },
@@ -783,15 +783,11 @@
       "symbol": "KRW=X",
       "name": "美元/韩元",
       "pair": "USD/KRW",
-      "rate": 1333.61,
-      "change": 3.06,
-      "change_pct": 0.23,
-      "date": "2026-12-31",
+      "rate": 1326.8,
+      "change": -6.81,
+      "change_pct": -0.51,
+      "date": "2027-01-01",
       "history": [
-        [
-          "2026-11-18",
-          1333.01
-        ],
         [
           "2026-11-19",
           1330.4
@@ -911,6 +907,10 @@
         [
           "2026-12-31",
           1333.61
+        ],
+        [
+          "2027-01-01",
+          1326.8
         ]
       ]
     }
@@ -922,22 +922,22 @@
         "name": "英伟达",
         "news": [
           {
-            "title": "存储芯片价格持续刹车！NAND闪存两个月内暴跌21%",
-            "source": "财闻",
-            "time": "2027-01-01 09:56",
-            "link": "https://finance.eastmoney.com/a/202701013969814616.html"
-          },
-          {
-            "title": "古巴遭袭后劳尔·卡斯特罗发声：坚信团结的古巴将克服一切障碍",
+            "title": "2026年全球主要股指涨跌幅",
             "source": "第一财经",
-            "time": "2027-01-01 09:49",
-            "link": "https://finance.eastmoney.com/a/202701013969814334.html"
+            "time": "2027-01-01 13:39",
+            "link": "https://stock.eastmoney.com/a/202701013969831238.html"
           },
           {
-            "title": "种下“致富果” 育出好产业：鸣鸣很忙溯源临沧夏威夷果",
-            "source": "南方都市报",
-            "time": "2027-01-01 09:40",
-            "link": "https://finance.eastmoney.com/a/202701013969813955.html"
+            "title": "2026年A股收官：40股翻倍，九州一轨成“涨幅王”，贵州茅台仍是唯一千元股",
+            "source": "红星资本局",
+            "time": "2027-01-01 13:09",
+            "link": "https://finance.eastmoney.com/a/202701013969830971.html"
+          },
+          {
+            "title": "跨年夜深圳地铁客流创新高",
+            "source": "人民财讯",
+            "time": "2027-01-01 13:07",
+            "link": "https://finance.eastmoney.com/a/202701013969830526.html"
           }
         ]
       },
@@ -1042,22 +1042,22 @@
         "name": "微软",
         "news": [
           {
+            "title": "应白宫“要求” OpenAI、Anthropic等头部科技公司引入独立机构监管AI",
+            "source": "中新经纬",
+            "time": "2027-01-01 11:11",
+            "link": "https://finance.eastmoney.com/a/202701013969822666.html"
+          },
+          {
+            "title": "OpenAI、Anthropic等头部科技公司引入独立机构监管AI",
+            "source": "中新经纬",
+            "time": "2027-01-01 09:58",
+            "link": "https://finance.eastmoney.com/a/202701013969824865.html"
+          },
+          {
             "title": "科技巨头年度成绩单：苹果与亚马逊表现强劲 英伟达垫底",
             "source": "财闻",
             "time": "2027-01-01 09:30",
             "link": "https://finance.eastmoney.com/a/202701013969813398.html"
-          },
-          {
-            "title": "美股连跌四日",
-            "source": "上海证券报",
-            "time": "2027-01-01 09:10",
-            "link": "https://forex.eastmoney.com/a/202701013969812071.html"
-          },
-          {
-            "title": "隔夜欧美·1月1日",
-            "source": "大河财立方",
-            "time": "2027-01-01 08:14",
-            "link": "https://finance.eastmoney.com/a/202701013969809183.html"
           }
         ]
       },
@@ -1066,22 +1066,22 @@
         "name": "谷歌",
         "news": [
           {
+            "title": "应白宫“要求” OpenAI、Anthropic等头部科技公司引入独立机构监管AI",
+            "source": "中新经纬",
+            "time": "2027-01-01 11:11",
+            "link": "https://finance.eastmoney.com/a/202701013969822666.html"
+          },
+          {
+            "title": "OpenAI、Anthropic等头部科技公司引入独立机构监管AI",
+            "source": "中新经纬",
+            "time": "2027-01-01 09:58",
+            "link": "https://finance.eastmoney.com/a/202701013969824865.html"
+          },
+          {
             "title": "美股连跌四日",
             "source": "上海证券报",
             "time": "2027-01-01 09:10",
             "link": "https://forex.eastmoney.com/a/202701013969812071.html"
-          },
-          {
-            "title": "继SpaceX之后 英伟达押注的太空数据中心获批 可部署8.8万颗卫星",
-            "source": "凤凰网科技",
-            "time": "2027-01-01 08:51",
-            "link": "https://finance.eastmoney.com/a/202701013969810463.html"
-          },
-          {
-            "title": "美股四连阴告别2026，半导体光通信持续低迷，关税引爆铜矿股，中东阴云再起布油涨超7%",
-            "source": "第一财经",
-            "time": "2027-01-01 07:27",
-            "link": "https://bond.eastmoney.com/a/202701013969661042.html"
           }
         ]
       },
@@ -1090,22 +1090,22 @@
         "name": "Meta",
         "news": [
           {
+            "title": "应白宫“要求” OpenAI、Anthropic等头部科技公司引入独立机构监管AI",
+            "source": "中新经纬",
+            "time": "2027-01-01 11:11",
+            "link": "https://finance.eastmoney.com/a/202701013969822666.html"
+          },
+          {
+            "title": "OpenAI、Anthropic等头部科技公司引入独立机构监管AI",
+            "source": "中新经纬",
+            "time": "2027-01-01 09:58",
+            "link": "https://finance.eastmoney.com/a/202701013969824865.html"
+          },
+          {
             "title": "科技巨头年度成绩单：苹果与亚马逊表现强劲 英伟达垫底",
             "source": "财闻",
             "time": "2027-01-01 09:30",
             "link": "https://finance.eastmoney.com/a/202701013969813398.html"
-          },
-          {
-            "title": "美股连跌四日",
-            "source": "上海证券报",
-            "time": "2027-01-01 09:10",
-            "link": "https://forex.eastmoney.com/a/202701013969812071.html"
-          },
-          {
-            "title": "美股四连阴告别2026，半导体光通信持续低迷，关税引爆铜矿股，中东阴云再起布油涨超7%",
-            "source": "第一财经",
-            "time": "2027-01-01 07:27",
-            "link": "https://bond.eastmoney.com/a/202701013969661042.html"
           }
         ]
       },
@@ -1188,22 +1188,22 @@
         "name": "阿里巴巴",
         "news": [
           {
+            "title": "海尔加码数据中心业务 在深圳补齐液冷等能力",
+            "source": "界面新闻",
+            "time": "2027-01-01 11:38",
+            "link": "https://finance.eastmoney.com/a/202701013969825265.html"
+          },
+          {
+            "title": "1月1日每日研选 ｜ 国产算力迎来密集催化 “国芯国模”共振开启成长新周期",
+            "source": "上海证券报·中国证券网",
+            "time": "2027-01-01 10:07",
+            "link": "https://finance.eastmoney.com/a/202701013969818366.html"
+          },
+          {
             "title": "美股连跌四日",
             "source": "上海证券报",
             "time": "2027-01-01 09:10",
             "link": "https://forex.eastmoney.com/a/202701013969812071.html"
-          },
-          {
-            "title": "长三角大企业经营业绩报告发布：营收超20万亿元，五大优势行业增速快",
-            "source": "上观新闻",
-            "time": "2027-01-01 08:28",
-            "link": "https://finance.eastmoney.com/a/202701013969811597.html"
-          },
-          {
-            "title": "美股四连阴告别2026，半导体光通信持续低迷，关税引爆铜矿股，中东阴云再起布油涨超7%",
-            "source": "第一财经",
-            "time": "2027-01-01 07:27",
-            "link": "https://bond.eastmoney.com/a/202701013969661042.html"
           }
         ]
       },
@@ -1211,6 +1211,12 @@
         "symbol": "2513.HK",
         "name": "智谱",
         "news": [
+          {
+            "title": "投资人把脉2027：AI加速迈向物理世界 技术爆发与估值出清将同时发生",
+            "source": "界面新闻",
+            "time": "2027-01-01 09:30",
+            "link": "https://finance.eastmoney.com/a/202701013969815710.html"
+          },
           {
             "title": "天津智谱完成数千万元A轮融资",
             "source": "科创板日报",
@@ -1222,12 +1228,6 @@
             "source": "21世纪经济报道",
             "time": "2026-12-31 22:21",
             "link": "https://finance.eastmoney.com/a/202612313969504474.html"
-          },
-          {
-            "title": "港股通（深）净买入59.08亿港元",
-            "source": "证券时报网",
-            "time": "2026-12-31 21:26",
-            "link": "https://finance.eastmoney.com/a/202612313969432419.html"
           }
         ]
       },
@@ -1236,22 +1236,22 @@
         "name": "MiniMax",
         "news": [
           {
+            "title": "展望2027：三大抓手，锚定国产算力进阶方向",
+            "source": "财联社",
+            "time": "2027-01-01 12:09",
+            "link": "https://finance.eastmoney.com/a/202701013969827413.html"
+          },
+          {
+            "title": "1月1日每日研选 ｜ 国产算力迎来密集催化 “国芯国模”共振开启成长新周期",
+            "source": "上海证券报·中国证券网",
+            "time": "2027-01-01 10:07",
+            "link": "https://finance.eastmoney.com/a/202701013969818366.html"
+          },
+          {
             "title": "当AI黑手来敲门｜攻击时间按秒计算 一人同时发动数百个攻击！AI自动攻防时代要来了？",
             "source": "澎湃新闻",
             "time": "2027-01-01 07:43",
             "link": "https://finance.eastmoney.com/a/202701013969754148.html"
-          },
-          {
-            "title": "网安指数创单月最高涨幅",
-            "source": "经济参考网",
-            "time": "2026-12-31 22:12",
-            "link": "https://stock.eastmoney.com/a/202612313969485536.html"
-          },
-          {
-            "title": "梁文锋远离喧嚣，站在闭源的对面",
-            "source": "21世纪经济报道",
-            "time": "2026-12-31 21:08",
-            "link": "https://finance.eastmoney.com/a/202612313969411019.html"
           }
         ]
       },
@@ -1259,6 +1259,12 @@
         "symbol": "0981.HK",
         "name": "中芯国际",
         "news": [
+          {
+            "title": "展望2027：三大抓手，锚定国产算力进阶方向",
+            "source": "财联社",
+            "time": "2027-01-01 12:09",
+            "link": "https://finance.eastmoney.com/a/202701013969827413.html"
+          },
           {
             "title": "存储大年，中部两座半导体产业重镇的进阶",
             "source": "财联社",
@@ -1270,12 +1276,6 @@
             "source": "国际金融报",
             "time": "2026-12-31 22:14",
             "link": "https://finance.eastmoney.com/a/202612313969510876.html"
-          },
-          {
-            "title": "47.28亿元资金今日流入电子股",
-            "source": "证券时报网",
-            "time": "2026-12-31 21:27",
-            "link": "https://finance.eastmoney.com/a/202612313969444421.html"
           }
         ]
       },
@@ -1284,22 +1284,22 @@
         "name": "小米集团",
         "news": [
           {
-            "title": "小鹏集团全年累计交付新车454897台",
-            "source": "财联社",
-            "time": "2027-01-01 09:58",
-            "link": "https://finance.eastmoney.com/a/202701013969814770.html"
+            "title": "跨年夜深圳地铁客流创新高",
+            "source": "人民财讯",
+            "time": "2027-01-01 13:07",
+            "link": "https://finance.eastmoney.com/a/202701013969830526.html"
           },
           {
-            "title": "德国股市DAX指数连续四年上涨 企业盈利与利率走向或影响后市",
-            "source": "新华财经",
-            "time": "2027-01-01 09:44",
-            "link": "https://finance.eastmoney.com/a/202701013969812388.html"
+            "title": "石库门打造“锦绣酒肆”跨年市集，黄酒邂逅非遗丝绣演绎海派新年味",
+            "source": "上观新闻",
+            "time": "2027-01-01 13:06",
+            "link": "https://finance.eastmoney.com/a/202701013969830612.html"
           },
           {
-            "title": "比亚迪电子执行董事江向荣被刑拘 去年薪酬超900万元",
-            "source": "新黄河",
-            "time": "2027-01-01 09:40",
-            "link": "https://finance.eastmoney.com/a/202701013969813820.html"
+            "title": "2026年新势力车企全年销量出炉：鸿蒙智行超47.6万台；蔚来超40万台；极氪超38万辆；理想超40万辆；小米超43万台；零跑超100万台",
+            "source": "都市现场",
+            "time": "2027-01-01 13:01",
+            "link": "https://finance.eastmoney.com/a/202701013969830479.html"
           }
         ]
       }
@@ -1358,22 +1358,22 @@
         "name": "韩美半导体",
         "news": [
           {
-            "title": "德国股市DAX指数连续四年上涨 企业盈利与利率走向或影响后市",
-            "source": "新华财经",
-            "time": "2027-01-01 09:44",
-            "link": "https://finance.eastmoney.com/a/202701013969812388.html"
+            "title": "大摩最新预测：2027年AI领域芯片融资规模将突破3500亿美元 同比暴涨135%",
+            "source": "中新经纬",
+            "time": "2027-01-01 13:13",
+            "link": "https://stock.eastmoney.com/a/202701013969830732.html"
           },
           {
-            "title": "科技巨头年度成绩单：苹果与亚马逊表现强劲 英伟达垫底",
-            "source": "财闻",
-            "time": "2027-01-01 09:30",
-            "link": "https://finance.eastmoney.com/a/202701013969813398.html"
+            "title": "2026年A股收官：40股翻倍，九州一轨成“涨幅王”，贵州茅台仍是唯一千元股",
+            "source": "红星资本局",
+            "time": "2027-01-01 13:09",
+            "link": "https://finance.eastmoney.com/a/202701013969830971.html"
           },
           {
-            "title": "北交所将启动市值配售规则 网上申购设1万元市值门槛",
-            "source": "深圳商报·读创",
-            "time": "2027-01-01 09:20",
-            "link": "https://finance.eastmoney.com/a/202701013969811246.html"
+            "title": "展望2027：三大抓手，锚定国产算力进阶方向",
+            "source": "财联社",
+            "time": "2027-01-01 12:09",
+            "link": "https://finance.eastmoney.com/a/202701013969827413.html"
           }
         ]
       },
@@ -1408,22 +1408,22 @@
         "name": "中际旭创",
         "news": [
           {
-            "title": "重磅！2026年A股市场各大榜单出炉",
-            "source": "东方财富Choice数据",
-            "time": "2027-01-01 07:43",
-            "link": "https://finance.eastmoney.com/a/202701013969722574.html"
+            "title": "2026年A股收官：40股翻倍，九州一轨成“涨幅王”，贵州茅台仍是唯一千元股",
+            "source": "红星资本局",
+            "time": "2027-01-01 13:09",
+            "link": "https://finance.eastmoney.com/a/202701013969830971.html"
           },
           {
-            "title": "超1900亿元，历史新高",
-            "source": "中国证券报",
-            "time": "2026-12-31 23:21",
-            "link": "https://finance.eastmoney.com/a/202612313969569255.html"
+            "title": "展望2027：三大抓手，锚定国产算力进阶方向",
+            "source": "财联社",
+            "time": "2027-01-01 12:09",
+            "link": "https://finance.eastmoney.com/a/202701013969827413.html"
           },
           {
-            "title": "北交所最贵新股上市首日涨148.82%，深度绑定中际旭创、新易盛",
-            "source": "证券时报网",
-            "time": "2026-12-31 22:58",
-            "link": "https://finance.eastmoney.com/a/202612313969560231.html"
+            "title": "2026年A股回购全景盘点：超千家上市公司抛出回购方案 实际回购金额突破1800亿元",
+            "source": "每日经济新闻",
+            "time": "2027-01-01 11:17",
+            "link": "https://finance.eastmoney.com/a/202701013969823937.html"
           }
         ]
       },
@@ -1432,22 +1432,22 @@
         "name": "新易盛",
         "news": [
           {
+            "title": "2026年A股收官：40股翻倍，九州一轨成“涨幅王”，贵州茅台仍是唯一千元股",
+            "source": "红星资本局",
+            "time": "2027-01-01 13:09",
+            "link": "https://finance.eastmoney.com/a/202701013969830971.html"
+          },
+          {
+            "title": "展望2027：三大抓手，锚定国产算力进阶方向",
+            "source": "财联社",
+            "time": "2027-01-01 12:09",
+            "link": "https://finance.eastmoney.com/a/202701013969827413.html"
+          },
+          {
             "title": "2000亿光模块龙头，回购完成",
             "source": "中国证券报",
             "time": "2027-01-01 07:43",
             "link": "https://finance.eastmoney.com/a/202701013969758624.html"
-          },
-          {
-            "title": "重磅！2026年A股市场各大榜单出炉",
-            "source": "东方财富Choice数据",
-            "time": "2027-01-01 07:43",
-            "link": "https://finance.eastmoney.com/a/202701013969722574.html"
-          },
-          {
-            "title": "国常会部署“两重”建设有关工作；国内航线燃油附加费将下调丨21早新闻",
-            "source": "21世纪经济报道",
-            "time": "2027-01-01 07:20",
-            "link": "https://finance.eastmoney.com/a/202701013969632083.html"
           }
         ]
       },
@@ -1455,6 +1455,12 @@
         "symbol": "300394.SZ",
         "name": "天孚通信",
         "news": [
+          {
+            "title": "展望2027：三大抓手，锚定国产算力进阶方向",
+            "source": "财联社",
+            "time": "2027-01-01 12:09",
+            "link": "https://finance.eastmoney.com/a/202701013969827413.html"
+          },
           {
             "title": "12月31日3812只股发生盘后交易，启明星辰、中际旭创、新易盛等盘后交易额居前",
             "source": "证券时报网",
@@ -1466,12 +1472,6 @@
             "source": "证券时报网",
             "time": "2026-12-31 21:27",
             "link": "https://finance.eastmoney.com/a/202612313969448555.html"
-          },
-          {
-            "title": "百元股数量达146只，一日增加6只",
-            "source": "证券时报网",
-            "time": "2026-12-31 21:26",
-            "link": "https://finance.eastmoney.com/a/202612313969443276.html"
           }
         ]
       },
@@ -1479,6 +1479,12 @@
         "symbol": "603986.SS",
         "name": "兆易创新",
         "news": [
+          {
+            "title": "2026年A股收官：40股翻倍，九州一轨成“涨幅王”，贵州茅台仍是唯一千元股",
+            "source": "红星资本局",
+            "time": "2027-01-01 13:09",
+            "link": "https://finance.eastmoney.com/a/202701013969830971.html"
+          },
           {
             "title": "重磅！2026年A股市场各大榜单出炉",
             "source": "东方财富Choice数据",
@@ -1490,12 +1496,6 @@
             "source": "新京报",
             "time": "2026-12-31 21:52",
             "link": "https://finance.eastmoney.com/a/202612313969458661.html"
-          },
-          {
-            "title": "47.28亿元资金今日流入电子股",
-            "source": "证券时报网",
-            "time": "2026-12-31 21:27",
-            "link": "https://finance.eastmoney.com/a/202612313969444421.html"
           }
         ]
       },
@@ -1510,16 +1510,16 @@
             "link": "https://finance.eastmoney.com/a/202612313969510876.html"
           },
           {
-            "title": "百元股数量达146只，一日增加6只",
-            "source": "证券时报网",
-            "time": "2026-12-31 21:26",
-            "link": "https://finance.eastmoney.com/a/202612313969443276.html"
-          },
-          {
             "title": "华为鲲鹏概念涨6.80%，主力资金净流入这些股",
             "source": "证券时报网",
             "time": "2026-12-31 21:26",
             "link": "https://finance.eastmoney.com/a/202612313969434858.html"
+          },
+          {
+            "title": "百元股数量达146只，一日增加6只",
+            "source": "证券时报网",
+            "time": "2026-12-31 21:26",
+            "link": "https://finance.eastmoney.com/a/202612313969443276.html"
           }
         ]
       },
@@ -1528,22 +1528,22 @@
         "name": "长鑫科技",
         "news": [
           {
+            "title": "展望2027：三大抓手，锚定国产算力进阶方向",
+            "source": "财联社",
+            "time": "2027-01-01 12:09",
+            "link": "https://finance.eastmoney.com/a/202701013969827413.html"
+          },
+          {
+            "title": "中国高薪本科专业迎来硬科技时代",
+            "source": "第一财经",
+            "time": "2027-01-01 11:52",
+            "link": "https://finance.eastmoney.com/a/202701013969825611.html"
+          },
+          {
             "title": "重磅！2026年A股市场各大榜单出炉",
             "source": "东方财富Choice数据",
             "time": "2027-01-01 07:43",
             "link": "https://finance.eastmoney.com/a/202701013969722574.html"
-          },
-          {
-            "title": "长电科技深夜披露：发生火情的工厂拟于2027年1月1日起逐步复产，公司正与客户沟通交付安排",
-            "source": "每日经济新闻",
-            "time": "2026-12-31 23:33",
-            "link": "https://finance.eastmoney.com/a/202612313969575418.html"
-          },
-          {
-            "title": "一骑绝尘：中金公司登顶A股、港股IPO承销榜的背后",
-            "source": "21世纪经济报道",
-            "time": "2026-12-31 22:21",
-            "link": "https://finance.eastmoney.com/a/202612313969504474.html"
           }
         ]
       },
@@ -1576,22 +1576,22 @@
         "name": "寒武纪",
         "news": [
           {
+            "title": "2026年A股收官：40股翻倍，九州一轨成“涨幅王”，贵州茅台仍是唯一千元股",
+            "source": "红星资本局",
+            "time": "2027-01-01 13:09",
+            "link": "https://finance.eastmoney.com/a/202701013969830971.html"
+          },
+          {
+            "title": "1月1日每日研选 ｜ 国产算力迎来密集催化 “国芯国模”共振开启成长新周期",
+            "source": "上海证券报·中国证券网",
+            "time": "2027-01-01 10:07",
+            "link": "https://finance.eastmoney.com/a/202701013969818366.html"
+          },
+          {
             "title": "榜单出炉！96.93% 杨宗昌一人包揽冠亚军 五年期业绩冠军也是他",
             "source": "中国基金报",
             "time": "2027-01-01 09:08",
             "link": "https://finance.eastmoney.com/a/202701013969810971.html"
-          },
-          {
-            "title": "2027，给你“新发现”",
-            "source": "上观新闻",
-            "time": "2027-01-01 08:00",
-            "link": "https://finance.eastmoney.com/a/202701013969806959.html"
-          },
-          {
-            "title": "重磅！2026年A股市场各大榜单出炉",
-            "source": "东方财富Choice数据",
-            "time": "2027-01-01 07:43",
-            "link": "https://finance.eastmoney.com/a/202701013969722574.html"
           }
         ]
       }
