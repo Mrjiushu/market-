@@ -1,14 +1,14 @@
 {
-  "updated": "2027-01-02 04:40:06",
-  "updated_iso": "2027-01-02T04:40:06+08:00",
+  "updated": "2027-01-02 09:41:26",
+  "updated_iso": "2027-01-02T09:41:26+08:00",
   "timezone": "Asia/Shanghai",
   "markets": [
     {
       "key": "us",
       "name": "美股",
       "data_date": "2026-12-31",
-      "expected_date": "2026-12-31",
-      "stale": false,
+      "expected_date": "2027-01-01",
+      "stale": true,
       "items": [
         {
           "symbol": "^GSPC",
@@ -516,7 +516,7 @@
       "rate": 6.6543,
       "change": -0.0509,
       "change_pct": -0.76,
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "history": [
         [
           "2026-11-19",
@@ -639,7 +639,7 @@
           6.7052
         ],
         [
-          "2027-01-01",
+          "2027-01-02",
           6.6543
         ]
       ]
@@ -648,11 +648,15 @@
       "symbol": "JPY=X",
       "name": "美元/日元",
       "pair": "USD/JPY",
-      "rate": 162.55,
-      "change": 0.123,
-      "change_pct": 0.08,
-      "date": "2027-01-01",
+      "rate": 162.43,
+      "change": -0.309,
+      "change_pct": -0.19,
+      "date": "2026-12-31",
       "history": [
+        [
+          "2026-11-18",
+          159.5
+        ],
         [
           "2026-11-19",
           159.38
@@ -772,10 +776,6 @@
         [
           "2026-12-31",
           162.43
-        ],
-        [
-          "2027-01-01",
-          162.55
         ]
       ]
     },
@@ -783,11 +783,15 @@
       "symbol": "KRW=X",
       "name": "美元/韩元",
       "pair": "USD/KRW",
-      "rate": 1326.8,
-      "change": -6.81,
-      "change_pct": -0.51,
-      "date": "2027-01-01",
+      "rate": 1333.61,
+      "change": 3.06,
+      "change_pct": 0.23,
+      "date": "2026-12-31",
       "history": [
+        [
+          "2026-11-18",
+          1333.01
+        ],
         [
           "2026-11-19",
           1330.4
@@ -907,10 +911,6 @@
         [
           "2026-12-31",
           1333.61
-        ],
-        [
-          "2027-01-01",
-          1326.8
         ]
       ]
     }
@@ -922,22 +922,22 @@
         "name": "英伟达",
         "news": [
           {
-            "title": "老牌龙头药企转型进阶：从发现分子到兑现价值",
-            "source": "中国经营网",
-            "time": "2027-01-02 04:13",
-            "link": "https://finance.eastmoney.com/a/202701023969905674.html"
+            "title": "国产芯片大单来了！中国移动拟采购1.1万张阿里平头哥加速卡",
+            "source": "中国基金报",
+            "time": "2027-01-02 09:26",
+            "link": "https://finance.eastmoney.com/a/202701023969933216.html"
           },
           {
-            "title": "AI席卷游戏行业：已成为研发“标配”",
-            "source": "中国经营网",
-            "time": "2027-01-02 04:10",
-            "link": "https://finance.eastmoney.com/a/202701023969905714.html"
+            "title": "国产芯片，大单来了",
+            "source": "中国基金报",
+            "time": "2027-01-02 09:25",
+            "link": "https://finance.eastmoney.com/a/202701023969933329.html"
           },
           {
-            "title": "褪去规模滤镜 精耕提效成消费领域主线",
-            "source": "中国经营网",
-            "time": "2027-01-02 04:04",
-            "link": "https://finance.eastmoney.com/a/202701023969905266.html"
+            "title": "厦门港刷新单航次最大批量新能源汽车海运出口纪录",
+            "source": "第一财经",
+            "time": "2027-01-02 09:21",
+            "link": "https://finance.eastmoney.com/a/202701023969934178.html"
           }
         ]
       },
@@ -1066,6 +1066,12 @@
         "name": "谷歌",
         "news": [
           {
+            "title": "美国候任众议长杰弗里斯呼吁暂停先进 AI 模型开发，待安全得到确认后再推进，马斯克及OpenAI、Anthropic等公司首席执行官将接受听证",
+            "source": "中国侨网",
+            "time": "2027-01-02 06:52",
+            "link": "https://finance.eastmoney.com/a/202701023969911787.html"
+          },
+          {
             "title": "纽约州AI安全新规正式生效！OpenAI、Anthropic等巨头须在72小时内报告重大事故",
             "source": "财联社",
             "time": "2027-01-02 02:31",
@@ -1076,12 +1082,6 @@
             "source": "中国经营报",
             "time": "2027-01-01 21:17",
             "link": "https://finance.eastmoney.com/a/202701013969884957.html"
-          },
-          {
-            "title": "2027年美股AI公司怎么选？晨星“低估值”清单和福布斯“低配七巨头”组合",
-            "source": "财联社",
-            "time": "2027-01-01 19:10",
-            "link": "https://finance.eastmoney.com/a/202701013969873113.html"
           }
         ]
       },
@@ -1090,22 +1090,22 @@
         "name": "Meta",
         "news": [
           {
-            "title": "纽约州AI安全新规正式生效！OpenAI、Anthropic等巨头须在72小时内报告重大事故",
-            "source": "财联社",
-            "time": "2027-01-02 02:31",
-            "link": "https://finance.eastmoney.com/a/202701023969902848.html"
-          },
-          {
-            "title": "马斯克：机器人AI真正难题在于海量视觉信息的实时处理",
-            "source": "财联社",
-            "time": "2027-01-02 00:55",
-            "link": "https://finance.eastmoney.com/a/202701023969901979.html"
-          },
-          {
-            "title": "法院裁定：恒大地产集团破产；今天全社会跨区域人员流动量预计超2亿人次；微信宣布新功能；3.5亿台iPhone或面临威胁丨每经晚参",
+            "title": "美伊冲突大消息：美国发动空袭！以色列：将跟随美方行动；伊朗传出爆炸声；英外交部撤离驻伊人员；法院裁定：恒大地产集团破产｜每经早参",
             "source": "每日经济新闻",
-            "time": "2027-01-01 21:00",
-            "link": "https://finance.eastmoney.com/a/202701013969882666.html"
+            "time": "2027-01-02 08:17",
+            "link": "https://finance.eastmoney.com/a/202701023969926393.html"
+          },
+          {
+            "title": "突发！特朗普下令对伊发动新一轮大规模空袭！德黑兰传出爆炸声；以色列“最高警戒”，英外交部撤离驻伊人员；法院裁定：恒大地产集团破产丨每经早参",
+            "source": "每日经济新闻",
+            "time": "2027-01-02 06:54",
+            "link": "https://finance.eastmoney.com/a/202701023969912448.html"
+          },
+          {
+            "title": "美国候任众议长杰弗里斯呼吁暂停先进 AI 模型开发，待安全得到确认后再推进，马斯克及OpenAI、Anthropic等公司首席执行官将接受听证",
+            "source": "中国侨网",
+            "time": "2027-01-02 06:52",
+            "link": "https://finance.eastmoney.com/a/202701023969911787.html"
           }
         ]
       },
@@ -1188,22 +1188,22 @@
         "name": "阿里巴巴",
         "news": [
           {
+            "title": "国产芯片大单来了！中国移动拟采购1.1万张阿里平头哥加速卡",
+            "source": "中国基金报",
+            "time": "2027-01-02 09:26",
+            "link": "https://finance.eastmoney.com/a/202701023969933216.html"
+          },
+          {
+            "title": "国产芯片，大单来了",
+            "source": "中国基金报",
+            "time": "2027-01-02 09:25",
+            "link": "https://finance.eastmoney.com/a/202701023969933329.html"
+          },
+          {
             "title": "内存条贵过黄金 全球存储拐点将至",
             "source": "中国经营网",
             "time": "2027-01-02 03:22",
             "link": "https://finance.eastmoney.com/a/202701023969903815.html"
-          },
-          {
-            "title": "智算供需两旺 2027年将继续扩张",
-            "source": "中国经营网",
-            "time": "2027-01-02 03:16",
-            "link": "https://finance.eastmoney.com/a/202701023969904132.html"
-          },
-          {
-            "title": "转身硬科技？巨头迈入“大投资时代”",
-            "source": "中国经营网",
-            "time": "2027-01-02 03:10",
-            "link": "https://finance.eastmoney.com/a/202701023969903436.html"
           }
         ]
       },
@@ -1284,22 +1284,22 @@
         "name": "小米集团",
         "news": [
           {
-            "title": "老牌龙头药企转型进阶：从发现分子到兑现价值",
-            "source": "中国经营网",
-            "time": "2027-01-02 04:13",
-            "link": "https://finance.eastmoney.com/a/202701023969905674.html"
+            "title": "国产芯片大单来了！中国移动拟采购1.1万张阿里平头哥加速卡",
+            "source": "中国基金报",
+            "time": "2027-01-02 09:26",
+            "link": "https://finance.eastmoney.com/a/202701023969933216.html"
           },
           {
-            "title": "褪去规模滤镜 精耕提效成消费领域主线",
-            "source": "中国经营网",
-            "time": "2027-01-02 04:04",
-            "link": "https://finance.eastmoney.com/a/202701023969905266.html"
+            "title": "国产芯片，大单来了",
+            "source": "中国基金报",
+            "time": "2027-01-02 09:25",
+            "link": "https://finance.eastmoney.com/a/202701023969933329.html"
           },
           {
-            "title": "联合飞机副总裁牟伍峰：2027年无人货运有望迎来规模化突破",
-            "source": "中国经营网",
-            "time": "2027-01-02 03:40",
-            "link": "https://finance.eastmoney.com/a/202701023969904214.html"
+            "title": "长三角铁路今日预计发送248万人次 计划增开旅客列车137列",
+            "source": "财联社",
+            "time": "2027-01-02 09:12",
+            "link": "https://finance.eastmoney.com/a/202701023969933823.html"
           }
         ]
       }
@@ -1358,22 +1358,22 @@
         "name": "韩美半导体",
         "news": [
           {
-            "title": "2027具身智能产业竞争重心生变：从拼技术到拼投入产出",
-            "source": "中国经营网",
-            "time": "2027-01-02 03:46",
-            "link": "https://finance.eastmoney.com/a/202701023969904839.html"
+            "title": "经济日报：外部围堵挡不住中国芯片突破",
+            "source": "经济日报",
+            "time": "2027-01-02 09:04",
+            "link": "https://finance.eastmoney.com/a/202701023969908495.html"
           },
           {
-            "title": "机器人加速进厂上岗",
-            "source": "中国经营网",
-            "time": "2027-01-02 03:07",
-            "link": "https://finance.eastmoney.com/a/202701023969904669.html"
-          },
-          {
-            "title": "鹏城新能更新IPO招股书：毛利率下滑，上半年境外收入占比超99%",
+            "title": "三安光电控股股东及间接控股股东启动预重整，持有股份全被冻结！公司股权结构或生变",
             "source": "深圳商报·读创",
-            "time": "2027-01-02 00:13",
-            "link": "https://finance.eastmoney.com/a/202701023969901272.html"
+            "time": "2027-01-02 09:00",
+            "link": "https://finance.eastmoney.com/a/202701023969932764.html"
+          },
+          {
+            "title": "2026年A股分红融资画像：分红回购连续2年超2.7万亿元 1.16万亿元股权融资更“硬”",
+            "source": "数据宝",
+            "time": "2027-01-02 07:33",
+            "link": "https://finance.eastmoney.com/a/202701023969920153.html"
           }
         ]
       },
@@ -1408,6 +1408,12 @@
         "name": "中际旭创",
         "news": [
           {
+            "title": "2026年A股分红融资画像：分红回购连续2年超2.7万亿元 1.16万亿元股权融资更“硬”",
+            "source": "数据宝",
+            "time": "2027-01-02 07:33",
+            "link": "https://finance.eastmoney.com/a/202701023969920153.html"
+          },
+          {
             "title": "2026年港股IPO募资超4100亿港元：31只新股首日翻倍，年末超七成破发",
             "source": "澎湃新闻",
             "time": "2027-01-01 19:59",
@@ -1418,12 +1424,6 @@
             "source": "数据宝",
             "time": "2027-01-01 19:31",
             "link": "https://finance.eastmoney.com/a/202701013969873858.html"
-          },
-          {
-            "title": "一人包揽冠亚军，首尾差166个百分点！2026年主动权益基金业绩，看这里！",
-            "source": "券商中国",
-            "time": "2027-01-01 16:55",
-            "link": "https://finance.eastmoney.com/a/202701013969854161.html"
           }
         ]
       },
@@ -1462,16 +1462,16 @@
             "link": "https://finance.eastmoney.com/a/202701013969827413.html"
           },
           {
-            "title": "主力动向：12月31日特大单净流入247.02亿元",
-            "source": "证券时报网",
-            "time": "2026-12-31 21:27",
-            "link": "https://finance.eastmoney.com/a/202612313969448555.html"
-          },
-          {
             "title": "12月31日3812只股发生盘后交易，启明星辰、中际旭创、新易盛等盘后交易额居前",
             "source": "证券时报网",
             "time": "2026-12-31 21:27",
             "link": "https://finance.eastmoney.com/a/202612313969446858.html"
+          },
+          {
+            "title": "主力动向：12月31日特大单净流入247.02亿元",
+            "source": "证券时报网",
+            "time": "2026-12-31 21:27",
+            "link": "https://finance.eastmoney.com/a/202612313969448555.html"
           }
         ]
       },
@@ -1479,6 +1479,12 @@
         "symbol": "603986.SS",
         "name": "兆易创新",
         "news": [
+          {
+            "title": "2026年A股分红融资画像：分红回购连续2年超2.7万亿元 1.16万亿元股权融资更“硬”",
+            "source": "数据宝",
+            "time": "2027-01-02 07:33",
+            "link": "https://finance.eastmoney.com/a/202701023969920153.html"
+          },
           {
             "title": "2026年港股IPO募资超4100亿港元：31只新股首日翻倍，年末超七成破发",
             "source": "澎湃新闻",
@@ -1490,12 +1496,6 @@
             "source": "数据宝",
             "time": "2027-01-01 19:31",
             "link": "https://finance.eastmoney.com/a/202701013969873858.html"
-          },
-          {
-            "title": "一人包揽冠亚军，首尾差166个百分点！2026年主动权益基金业绩，看这里！",
-            "source": "券商中国",
-            "time": "2027-01-01 16:55",
-            "link": "https://finance.eastmoney.com/a/202701013969854161.html"
           }
         ]
       },
@@ -1528,6 +1528,12 @@
         "name": "长鑫科技",
         "news": [
           {
+            "title": "2026年A股分红融资画像：分红回购连续2年超2.7万亿元 1.16万亿元股权融资更“硬”",
+            "source": "数据宝",
+            "time": "2027-01-02 07:33",
+            "link": "https://finance.eastmoney.com/a/202701023969920153.html"
+          },
+          {
             "title": "内存条贵过黄金 全球存储拐点将至",
             "source": "中国经营网",
             "time": "2027-01-02 03:22",
@@ -1538,12 +1544,6 @@
             "source": "数据宝",
             "time": "2027-01-01 19:31",
             "link": "https://finance.eastmoney.com/a/202701013969873858.html"
-          },
-          {
-            "title": "12家券商发布1月金股：两家热门网安企业上榜 家电龙头最受青睐",
-            "source": "财联社",
-            "time": "2027-01-01 17:01",
-            "link": "https://finance.eastmoney.com/a/202701013969859144.html"
           }
         ]
       },
